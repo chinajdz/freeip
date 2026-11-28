@@ -6,18 +6,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇮🇷 IR 01 - port",
-        "🇮🇷 IR 02 - port",
-        "🇮🇷 IR 03 - port"
+        "🇳🇴 NO 01 - port"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇮🇷 IR 01 - port",
-        "🇮🇷 IR 02 - port",
-        "🇮🇷 IR 03 - port"
+        "🇳🇴 NO 01 - port"
       ],
       "url": "https://www.google.com/generate_204"
     },
