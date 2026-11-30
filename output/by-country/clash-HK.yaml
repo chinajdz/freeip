@@ -12,18 +12,6 @@ proxies:
   password: j4DddfVh3zON1s3Wfbmdn2WWhLCWAaOJyKqdeKvxh4A=
   udp: true
 - name: 🇭🇰 中国香港 (Hong Kong) 02 - port
-  type: vless
-  server: 210.0.244.192
-  port: 443
-  uuid: bce79198-02ad-498a-82a1-cbf913a70bf3
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: GJKLu2oIjaK0pWBB5Xlfu3lKUj8uZktESogwQlLVJTw
-  servername: cloudflare.com
-  client-fingerprint: chrome
-- name: 🇭🇰 中国香港 (Hong Kong) 03 - port
   type: ss
   server: 213.176.92.148
   port: 40647
@@ -37,7 +25,6 @@ proxy-groups:
   - AUTO
   - 🇭🇰 中国香港 (Hong Kong) 01 - port
   - 🇭🇰 中国香港 (Hong Kong) 02 - port
-  - 🇭🇰 中国香港 (Hong Kong) 03 - port
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -45,6 +32,5 @@ proxy-groups:
   proxies:
   - 🇭🇰 中国香港 (Hong Kong) 01 - port
   - 🇭🇰 中国香港 (Hong Kong) 02 - port
-  - 🇭🇰 中国香港 (Hong Kong) 03 - port
 rules:
 - MATCH,PROXIES
