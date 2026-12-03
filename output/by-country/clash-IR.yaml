@@ -1,0 +1,34 @@
+port: 7890
+socks-port: 7891
+allow-lan: true
+mode: rule
+log-level: info
+proxies:
+- name: 🇮🇷 IR 01 - port
+  type: vless
+  server: 45.142.189.98
+  port: 443
+  uuid: 8e898e7b-158d-4505-a490-8e7ee8a81767
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: www.iran-technology.com
+  network: ws
+  ws-opts:
+    path: /ZxCvBnM!2345qWeRtYui1EN
+    headers:
+      Host: www.iran-technology.com
+proxy-groups:
+- name: PROXIES
+  type: select
+  proxies:
+  - AUTO
+  - 🇮🇷 IR 01 - port
+- name: AUTO
+  type: url-test
+  url: https://www.google.com/generate_204
+  interval: 300
+  proxies:
+  - 🇮🇷 IR 01 - port
+rules:
+- MATCH,PROXIES

@@ -25,6 +25,15 @@ proxies:
     public-key: pEyJlQvRSBJYTJDa04wUUE2lxhaQ-RS-tsjKCw8Jjl8
   servername: 6bab49t.pl4.h1clayd.click
   client-fingerprint: firefox
+- name: 🇵🇱 PL 03 - port
+  type: vless
+  server: 144.31.171.12
+  port: 443
+  uuid: 9c26c094-b48e-4be7-9c91-f960daace09a
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: pl2.omgcloud.ru
 proxy-groups:
 - name: PROXIES
   type: select
@@ -32,6 +41,7 @@ proxy-groups:
   - AUTO
   - 🇵🇱 PL 01 - port
   - 🇵🇱 PL 02 - port
+  - 🇵🇱 PL 03 - port
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -39,5 +49,6 @@ proxy-groups:
   proxies:
   - 🇵🇱 PL 01 - port
   - 🇵🇱 PL 02 - port
+  - 🇵🇱 PL 03 - port
 rules:
 - MATCH,PROXIES
