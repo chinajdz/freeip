@@ -6,13 +6,18 @@ log-level: info
 proxies:
 - name: 🇷🇺 俄罗斯 (Russia) 01 - port
   type: vless
-  server: 176.114.83.136
+  server: 5.23.53.44
   port: 443
-  uuid: 00000000-0000-0001-0000-000000000000
+  uuid: 62713f49-9138-410b-b249-7a53c843c5d2
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: qmhqtjkrnwqriwdqek.fcloudservices.site
+  servername: baza221.wba-pn.ru
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 5.23.53.44
 - name: 🇷🇺 俄罗斯 (Russia) 02 - port
   type: vless
   server: 5.23.53.44
@@ -28,6 +33,24 @@ proxies:
     headers:
       Host: 5.23.53.44
 - name: 🇷🇺 俄罗斯 (Russia) 03 - port
+  type: vless
+  server: 176.114.83.136
+  port: 443
+  uuid: 00000000-0000-0001-0000-000000000000
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: qmhqtjkrnwqriwdqek.fcloudservices.site
+- name: 🇷🇺 俄罗斯 (Russia) 04 - port
+  type: vless
+  server: 176.114.83.136
+  port: 443
+  uuid: 00000000-0000-0001-0000-000000000000
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: qmhqtjkrnwqriwdqek.fcloudservices.site
+- name: 🇷🇺 俄罗斯 (Russia) 05 - port
   type: vless
   server: 5.23.53.44
   port: 443
@@ -49,6 +72,8 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 01 - port
   - 🇷🇺 俄罗斯 (Russia) 02 - port
   - 🇷🇺 俄罗斯 (Russia) 03 - port
+  - 🇷🇺 俄罗斯 (Russia) 04 - port
+  - 🇷🇺 俄罗斯 (Russia) 05 - port
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -57,5 +82,7 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 01 - port
   - 🇷🇺 俄罗斯 (Russia) 02 - port
   - 🇷🇺 俄罗斯 (Russia) 03 - port
+  - 🇷🇺 俄罗斯 (Russia) 04 - port
+  - 🇷🇺 俄罗斯 (Russia) 05 - port
 rules:
 - MATCH,PROXIES
