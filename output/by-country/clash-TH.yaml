@@ -4,31 +4,30 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇯🇵 日本 (Japan) 01 (家宽) - port
+- name: 🇹🇭 TH 01 - port
   type: vless
-  server: 188.114.97.1
-  port: 443
-  uuid: 7f3a9c21-4b8e-4d01-a502-1a2b3c4d0311
+  server: aisplay.ais.co.th
+  port: 80
+  uuid: c8c991f5-78b3-4224-918c-3b973fc1b42a
   udp: true
-  tls: true
+  tls: false
   skip-cert-verify: true
-  servername: orc.a56.me
   network: ws
   ws-opts:
-    path: /cdnws
+    path: /zaya
     headers:
-      Host: orc.a56.me
+      Host: d18hybc8il36ui.cloudfront.net
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇯🇵 日本 (Japan) 01 (家宽) - port
+  - 🇹🇭 TH 01 - port
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
-  - 🇯🇵 日本 (Japan) 01 (家宽) - port
+  - 🇹🇭 TH 01 - port
 rules:
 - MATCH,PROXIES

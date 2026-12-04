@@ -6,14 +6,16 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇯🇵 日本 (Japan) 01 (家宽) - port"
+        "🇹🇭 TH 01 (家宽) - port",
+        "🇩🇪 德国 (Germany) 02 (家宽) - port"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇯🇵 日本 (Japan) 01 (家宽) - port"
+        "🇹🇭 TH 01 (家宽) - port",
+        "🇩🇪 德国 (Germany) 02 (家宽) - port"
       ],
       "url": "https://www.google.com/generate_204"
     },

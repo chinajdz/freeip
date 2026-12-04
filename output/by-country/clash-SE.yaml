@@ -5,30 +5,24 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇸🇪 SE 01 - port
-  type: vmess
-  server: 62.93.166.184
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: vless
+  server: 91.98.109.89
+  port: 443
+  uuid: 93e81c90-4691-4003-85d1-1f04706f0da3
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: static.162.118.47.78.clients.your-server.de
 - name: 🇸🇪 SE 02 - port
-  type: vmess
-  server: 62.93.166.184
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 138.199.55.243
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 - name: 🇸🇪 SE 03 - port
   type: vmess
-  server: 138.199.55.230
+  server: 62.93.166.184
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -45,6 +39,17 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇸🇪 SE 05 - port
+  type: vmess
+  server: 138.199.55.230
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇸🇪 SE 06 - port
   type: vless
   server: 5.178.109.174
   port: 14430
@@ -57,6 +62,28 @@ proxies:
     path: /vless
     headers:
       Host: 5.178.109.174
+- name: 🇸🇪 SE 07 - port
+  type: vmess
+  server: 62.93.166.184
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇸🇪 SE 08 - port
+  type: vmess
+  server: 62.93.166.184
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -67,6 +94,9 @@ proxy-groups:
   - 🇸🇪 SE 03 - port
   - 🇸🇪 SE 04 - port
   - 🇸🇪 SE 05 - port
+  - 🇸🇪 SE 06 - port
+  - 🇸🇪 SE 07 - port
+  - 🇸🇪 SE 08 - port
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -77,5 +107,8 @@ proxy-groups:
   - 🇸🇪 SE 03 - port
   - 🇸🇪 SE 04 - port
   - 🇸🇪 SE 05 - port
+  - 🇸🇪 SE 06 - port
+  - 🇸🇪 SE 07 - port
+  - 🇸🇪 SE 08 - port
 rules:
 - MATCH,PROXIES
