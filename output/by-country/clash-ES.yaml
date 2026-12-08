@@ -5,13 +5,66 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇪🇸 西班牙 (Spain) 01 - port
-  type: ss
-  server: 108.181.121.170
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: qItG8SueYQcP
+  type: vless
+  server: 212.227.235.66
+  port: 2053
+  uuid: 06b21aa9-65fe-4896-b0b6-a72182e1ed8a
   udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: vXr6yPHRK6IKYGTf5sKTBAbdQg3OJWeDFemYUFYXlTU
+  servername: www.apple.com
+  client-fingerprint: ios
 - name: 🇪🇸 西班牙 (Spain) 02 - port
+  type: vless
+  server: 212.227.235.66
+  port: 2053
+  uuid: 06b21aa9-65fe-4896-b0b6-a72182e1ed8a
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: vXr6yPHRK6IKYGTf5sKTBAbdQg3OJWeDFemYUFYXlTU
+  servername: www.apple.com
+  client-fingerprint: firefox
+- name: 🇪🇸 西班牙 (Spain) 03 - port
+  type: vless
+  server: 212.227.235.66
+  port: 2053
+  uuid: 06b21aa9-65fe-4896-b0b6-a72182e1ed8a
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: vXr6yPHRK6IKYGTf5sKTBAbdQg3OJWeDFemYUFYXlTU
+  servername: www.apple.com
+  client-fingerprint: firefox
+- name: 🇪🇸 西班牙 (Spain) 04 - port
+  type: vless
+  server: 212.227.235.66
+  port: 2053
+  uuid: 06b21aa9-65fe-4896-b0b6-a72182e1ed8a
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: vXr6yPHRK6IKYGTf5sKTBAbdQg3OJWeDFemYUFYXlTU
+  servername: www.apple.com
+  client-fingerprint: edge
+- name: 🇪🇸 西班牙 (Spain) 05 - port
+  type: vless
+  server: 212.227.235.66
+  port: 2053
+  uuid: 06b21aa9-65fe-4896-b0b6-a72182e1ed8a
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: vXr6yPHRK6IKYGTf5sKTBAbdQg3OJWeDFemYUFYXlTU
+  servername: www.apple.com
+  client-fingerprint: chrome
+- name: 🇪🇸 西班牙 (Spain) 06 - port
   type: vless
   server: 196.242.3.9
   port: 443
@@ -23,6 +76,13 @@ proxies:
     public-key: 9XQoqN7-WFqEQyy7qCfnduEISTbInIc3O-JOCB7PM2w
   servername: c12d96t.es7.h1clayd.click
   client-fingerprint: chrome
+- name: 🇪🇸 西班牙 (Spain) 07 - port
+  type: ss
+  server: 108.181.121.170
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: qItG8SueYQcP
+  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -30,6 +90,11 @@ proxy-groups:
   - AUTO
   - 🇪🇸 西班牙 (Spain) 01 - port
   - 🇪🇸 西班牙 (Spain) 02 - port
+  - 🇪🇸 西班牙 (Spain) 03 - port
+  - 🇪🇸 西班牙 (Spain) 04 - port
+  - 🇪🇸 西班牙 (Spain) 05 - port
+  - 🇪🇸 西班牙 (Spain) 06 - port
+  - 🇪🇸 西班牙 (Spain) 07 - port
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -37,5 +102,10 @@ proxy-groups:
   proxies:
   - 🇪🇸 西班牙 (Spain) 01 - port
   - 🇪🇸 西班牙 (Spain) 02 - port
+  - 🇪🇸 西班牙 (Spain) 03 - port
+  - 🇪🇸 西班牙 (Spain) 04 - port
+  - 🇪🇸 西班牙 (Spain) 05 - port
+  - 🇪🇸 西班牙 (Spain) 06 - port
+  - 🇪🇸 西班牙 (Spain) 07 - port
 rules:
 - MATCH,PROXIES
