@@ -6,22 +6,28 @@ log-level: info
 proxies:
 - name: 🇸🇨 SC 01 - port
   type: vless
-  server: 45.145.56.45
+  server: 196.196.148.85
   port: 443
-  uuid: c23c9520-ae93-4380-8328-921fd7bedc5f
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 45.145.56.78
+  reality-opts:
+    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
+  servername: 5d0319t.nl7.h1clayd.click
+  client-fingerprint: firefox
 - name: 🇸🇨 SC 02 - port
   type: vless
-  server: 45.145.56.45
+  server: 196.242.10.27
   port: 443
-  uuid: c23c9520-ae93-4380-8328-921fd7bedc5f
+  uuid: 2d6b68d0-8376-4338-8225-db1c8226a6eb
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 45.145.56.78
+  reality-opts:
+    public-key: U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM
+  servername: 8d3887t.nl25.h1clayd.shop
+  client-fingerprint: chrome
 - name: 🇸🇨 SC 03 - port
   type: vless
   server: 45.145.56.45
@@ -40,6 +46,33 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 45.145.56.78
+- name: 🇸🇨 SC 05 - port
+  type: vless
+  server: 45.145.56.45
+  port: 443
+  uuid: c23c9520-ae93-4380-8328-921fd7bedc5f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 45.145.56.78
+- name: 🇸🇨 SC 06 - port
+  type: vless
+  server: 45.145.56.45
+  port: 443
+  uuid: c23c9520-ae93-4380-8328-921fd7bedc5f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 45.145.56.78
+- name: 🇸🇨 SC 07 - port
+  type: vless
+  server: 45.145.56.45
+  port: 443
+  uuid: c23c9520-ae93-4380-8328-921fd7bedc5f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 45.145.56.78
 proxy-groups:
 - name: PROXIES
   type: select
@@ -49,6 +82,9 @@ proxy-groups:
   - 🇸🇨 SC 02 - port
   - 🇸🇨 SC 03 - port
   - 🇸🇨 SC 04 - port
+  - 🇸🇨 SC 05 - port
+  - 🇸🇨 SC 06 - port
+  - 🇸🇨 SC 07 - port
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -58,5 +94,8 @@ proxy-groups:
   - 🇸🇨 SC 02 - port
   - 🇸🇨 SC 03 - port
   - 🇸🇨 SC 04 - port
+  - 🇸🇨 SC 05 - port
+  - 🇸🇨 SC 06 - port
+  - 🇸🇨 SC 07 - port
 rules:
 - MATCH,PROXIES
