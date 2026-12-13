@@ -1,0 +1,50 @@
+port: 7890
+socks-port: 7891
+allow-lan: true
+mode: rule
+log-level: info
+proxies:
+- name: 🇷🇺 俄罗斯 (Russia) 01 - port
+  type: vless
+  server: ridge79.nookandladle.xyz
+  port: 443
+  uuid: ac1b4994-a9db-4b34-a5d6-70fcd0591b0a
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ridge79.nookandladle.xyz
+  network: ws
+  ws-opts:
+    path: /api/ridge/r79-nl
+    headers:
+      Host: ridge79.nookandladle.xyz
+- name: 🇷🇺 俄罗斯 (Russia) 02 - port
+  type: vless
+  server: journal14.pocketfern.top
+  port: 443
+  uuid: 7f7246a7-10f6-443e-8d2b-91a84403d257
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: journal14.pocketfern.top
+  network: ws
+  ws-opts:
+    path: /api/editions/j14-de
+    headers:
+      Host: journal14.pocketfern.top
+proxy-groups:
+- name: PROXIES
+  type: select
+  proxies:
+  - AUTO
+  - 🇷🇺 俄罗斯 (Russia) 01 - port
+  - 🇷🇺 俄罗斯 (Russia) 02 - port
+- name: AUTO
+  type: url-test
+  url: https://www.google.com/generate_204
+  interval: 300
+  proxies:
+  - 🇷🇺 俄罗斯 (Russia) 01 - port
+  - 🇷🇺 俄罗斯 (Russia) 02 - port
+rules:
+- MATCH,PROXIES
