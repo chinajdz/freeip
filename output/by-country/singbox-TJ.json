@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "outbounds": [
+    {
+      "type": "selector",
+      "tag": "select",
+      "outbounds": [
+        "auto",
+        "🇹🇯 TJ 01 - port",
+        "🇹🇯 TJ 02 - port",
+        "🇹🇯 TJ 03 - port",
+        "🇹🇯 TJ 04 - port"
+      ]
+    },
+    {
+      "type": "urltest",
+      "tag": "auto",
+      "outbounds": [
+        "🇹🇯 TJ 01 - port",
+        "🇹🇯 TJ 02 - port",
+        "🇹🇯 TJ 03 - port",
+        "🇹🇯 TJ 04 - port"
+      ],
+      "url": "https://www.google.com/generate_204"
+    },
+    {
+      "type": "direct",
+      "tag": "direct"
+    },
+    {
+      "type": "block",
+      "tag": "block"
+    }
+  ]
+}

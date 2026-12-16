@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "outbounds": [
+    {
+      "type": "selector",
+      "tag": "select",
+      "outbounds": [
+        "auto",
+        "🇳🇵 NP 01 - port",
+        "🇳🇵 NP 02 - port",
+        "🇳🇵 NP 03 - port",
+        "🇳🇵 NP 04 - port",
+        "🇳🇵 NP 05 - port",
+        "🇳🇵 NP 06 - port"
+      ]
+    },
+    {
+      "type": "urltest",
+      "tag": "auto",
+      "outbounds": [
+        "🇳🇵 NP 01 - port",
+        "🇳🇵 NP 02 - port",
+        "🇳🇵 NP 03 - port",
+        "🇳🇵 NP 04 - port",
+        "🇳🇵 NP 05 - port",
+        "🇳🇵 NP 06 - port"
+      ],
+      "url": "https://www.google.com/generate_204"
+    },
+    {
+      "type": "direct",
+      "tag": "direct"
+    },
+    {
+      "type": "block",
+      "tag": "block"
+    }
+  ]
+}

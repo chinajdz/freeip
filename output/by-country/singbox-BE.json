@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "outbounds": [
+    {
+      "type": "selector",
+      "tag": "select",
+      "outbounds": [
+        "auto",
+        "🇧🇪 BE 01 - port",
+        "🇧🇪 BE 02 - port",
+        "🇧🇪 BE 03 - port",
+        "🇧🇪 BE 04 - port",
+        "🇧🇪 BE 05 - port",
+        "🇧🇪 BE 06 - port",
+        "🇧🇪 BE 07 - port",
+        "🇧🇪 BE 08 - port",
+        "🇧🇪 BE 09 - port",
+        "🇧🇪 BE 10 - port"
+      ]
+    },
+    {
+      "type": "urltest",
+      "tag": "auto",
+      "outbounds": [
+        "🇧🇪 BE 01 - port",
+        "🇧🇪 BE 02 - port",
+        "🇧🇪 BE 03 - port",
+        "🇧🇪 BE 04 - port",
+        "🇧🇪 BE 05 - port",
+        "🇧🇪 BE 06 - port",
+        "🇧🇪 BE 07 - port",
+        "🇧🇪 BE 08 - port",
+        "🇧🇪 BE 09 - port",
+        "🇧🇪 BE 10 - port"
+      ],
+      "url": "https://www.google.com/generate_204"
+    },
+    {
+      "type": "direct",
+      "tag": "direct"
+    },
+    {
+      "type": "block",
+      "tag": "block"
+    }
+  ]
+}
