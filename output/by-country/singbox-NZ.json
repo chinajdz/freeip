@@ -6,14 +6,18 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇬🇷 GR 01 - port"
+        "🇳🇿 NZ 01 - port",
+        "🇳🇿 NZ 02 - port",
+        "🇳🇿 NZ 03 - port"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇬🇷 GR 01 - port"
+        "🇳🇿 NZ 01 - port",
+        "🇳🇿 NZ 02 - port",
+        "🇳🇿 NZ 03 - port"
       ],
       "url": "https://www.google.com/generate_204"
     },

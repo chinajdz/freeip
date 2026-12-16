@@ -14,7 +14,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 147.136.86.6
+  servername: xmfhlpy.com
 - name: 🇳🇵 NP 02 - port
   type: vmess
   server: 147.136.86.6
@@ -47,7 +47,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 147.136.86.6
+  servername: ''
 - name: 🇳🇵 NP 05 - port
   type: vmess
   server: 147.136.86.6
@@ -69,6 +69,61 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇳🇵 NP 07 - port
+  type: vmess
+  server: 147.136.86.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇳🇵 NP 08 - port
+  type: vmess
+  server: 147.136.86.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇳🇵 NP 09 - port
+  type: vmess
+  server: 147.136.86.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇳🇵 NP 10 - port
+  type: vmess
+  server: 147.136.86.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇳🇵 NP 11 - port
+  type: vmess
+  server: 147.136.86.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
   servername: ''
 proxy-groups:
 - name: PROXIES
@@ -81,6 +136,11 @@ proxy-groups:
   - 🇳🇵 NP 04 - port
   - 🇳🇵 NP 05 - port
   - 🇳🇵 NP 06 - port
+  - 🇳🇵 NP 07 - port
+  - 🇳🇵 NP 08 - port
+  - 🇳🇵 NP 09 - port
+  - 🇳🇵 NP 10 - port
+  - 🇳🇵 NP 11 - port
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -92,5 +152,10 @@ proxy-groups:
   - 🇳🇵 NP 04 - port
   - 🇳🇵 NP 05 - port
   - 🇳🇵 NP 06 - port
+  - 🇳🇵 NP 07 - port
+  - 🇳🇵 NP 08 - port
+  - 🇳🇵 NP 09 - port
+  - 🇳🇵 NP 10 - port
+  - 🇳🇵 NP 11 - port
 rules:
 - MATCH,PROXIES
