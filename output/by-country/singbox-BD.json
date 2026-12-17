@@ -6,14 +6,30 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇧🇩 BD 01 - port"
+        "🇧🇩 BD 01 - port",
+        "🇧🇩 BD 02 - port",
+        "🇧🇩 BD 03 - port",
+        "🇧🇩 BD 04 - port",
+        "🇧🇩 BD 05 - port",
+        "🇧🇩 BD 06 - port",
+        "🇧🇩 BD 07 - port",
+        "🇧🇩 BD 08 - port",
+        "🇧🇩 BD 09 - port"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇧🇩 BD 01 - port"
+        "🇧🇩 BD 01 - port",
+        "🇧🇩 BD 02 - port",
+        "🇧🇩 BD 03 - port",
+        "🇧🇩 BD 04 - port",
+        "🇧🇩 BD 05 - port",
+        "🇧🇩 BD 06 - port",
+        "🇧🇩 BD 07 - port",
+        "🇧🇩 BD 08 - port",
+        "🇧🇩 BD 09 - port"
       ],
       "url": "https://www.google.com/generate_204"
     },
