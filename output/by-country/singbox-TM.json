@@ -6,14 +6,20 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇹🇲 TM 01 - port"
+        "🇹🇲 TM 01 - port",
+        "🇹🇲 TM 02 - port",
+        "🇹🇲 TM 03 - port",
+        "🇹🇲 TM 04 - port"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇹🇲 TM 01 - port"
+        "🇹🇲 TM 01 - port",
+        "🇹🇲 TM 02 - port",
+        "🇹🇲 TM 03 - port",
+        "🇹🇲 TM 04 - port"
       ],
       "url": "https://www.google.com/generate_204"
     },
