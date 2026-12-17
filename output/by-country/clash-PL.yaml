@@ -5,6 +5,65 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇵🇱 PL 01 - port
+  type: vless
+  server: 144.31.171.20
+  port: 443
+  uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: pl2.omgcloud.ru
+- name: 🇵🇱 PL 02 - port
+  type: ss
+  server: 178.95.224.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇵🇱 PL 03 - port
+  type: vless
+  server: 144.31.171.1
+  port: 443
+  uuid: aa3a0bcb-41e9-42cf-b083-b1fce7fc950f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: pl2.omgcloud.ru
+- name: 🇵🇱 PL 04 - port
+  type: vless
+  server: 144.31.171.1
+  port: 443
+  uuid: aa3a0bcb-41e9-42cf-b083-b1fce7fc950f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: pl2.omgcloud.ru
+- name: 🇵🇱 PL 05 - port
+  type: ss
+  server: 178.95.224.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇵🇱 PL 06 - port
+  type: vless
+  server: 144.31.171.12
+  port: 443
+  uuid: 9c26c094-b48e-4be7-9c91-f960daace09a
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: pl2.omgcloud.ru
+- name: 🇵🇱 PL 07 - port
+  type: vless
+  server: 144.31.171.12
+  port: 443
+  uuid: 9c26c094-b48e-4be7-9c91-f960daace09a
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: pl2.omgcloud.ru
+- name: 🇵🇱 PL 08 - port
   type: vmess
   server: 178.95.224.6
   port: 11371
@@ -15,77 +74,11 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇵🇱 PL 02 - port
-  type: vless
-  server: 144.31.171.12
-  port: 443
-  uuid: 9c26c094-b48e-4be7-9c91-f960daace09a
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: pl2.omgcloud.ru
-- name: 🇵🇱 PL 03 - port
-  type: vless
-  server: 0dbe20t.pl9.pellwick.top
-  port: 443
-  uuid: cd4d6821-8096-4f63-b853-9e587d72dadc
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: NZUxn8OHbUou4yBh1fE0XN1F2n6qjxYRh0P1AvUtDhM
-  servername: 0dbe20t.pl9.pellwick.top
-  client-fingerprint: firefox
-- name: 🇵🇱 PL 04 - port
-  type: vless
-  server: 144.31.171.1
-  port: 443
-  uuid: c23c9520-ae93-4380-8328-921fd7bedc5f
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: pl2.omgcloud.ru
-- name: 🇵🇱 PL 05 - port
-  type: vless
-  server: 144.31.171.1
-  port: 443
-  uuid: aa3a0bcb-41e9-42cf-b083-b1fce7fc950f
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: pl2.omgcloud.ru
-- name: 🇵🇱 PL 06 - port
+- name: 🇵🇱 PL 09 - port
   type: vless
   server: 144.31.171.20
   port: 443
   uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: pl2.omgcloud.ru
-- name: 🇵🇱 PL 07 - port
-  type: vless
-  server: 144.31.171.1
-  port: 443
-  uuid: c23c9520-ae93-4380-8328-921fd7bedc5f
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: pl2.omgcloud.ru
-- name: 🇵🇱 PL 08 - port
-  type: vless
-  server: 144.31.171.1
-  port: 443
-  uuid: aa3a0bcb-41e9-42cf-b083-b1fce7fc950f
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: pl2.omgcloud.ru
-- name: 🇵🇱 PL 09 - port
-  type: vless
-  server: 144.31.171.12
-  port: 443
-  uuid: 9c26c094-b48e-4be7-9c91-f960daace09a
   udp: true
   tls: true
   skip-cert-verify: true
@@ -95,24 +88,6 @@ proxies:
   server: 144.31.171.12
   port: 443
   uuid: 9c26c094-b48e-4be7-9c91-f960daace09a
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: pl2.omgcloud.ru
-- name: 🇵🇱 PL 11 - port
-  type: vless
-  server: 144.31.171.20
-  port: 443
-  uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: pl2.omgcloud.ru
-- name: 🇵🇱 PL 12 - port
-  type: vless
-  server: 144.31.171.20
-  port: 443
-  uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
   udp: true
   tls: true
   skip-cert-verify: true
@@ -132,8 +107,6 @@ proxy-groups:
   - 🇵🇱 PL 08 - port
   - 🇵🇱 PL 09 - port
   - 🇵🇱 PL 10 - port
-  - 🇵🇱 PL 11 - port
-  - 🇵🇱 PL 12 - port
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -149,7 +122,5 @@ proxy-groups:
   - 🇵🇱 PL 08 - port
   - 🇵🇱 PL 09 - port
   - 🇵🇱 PL 10 - port
-  - 🇵🇱 PL 11 - port
-  - 🇵🇱 PL 12 - port
 rules:
 - MATCH,PROXIES
