@@ -12,20 +12,6 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇪🇪 EE 02 - port
-  type: vless
-  server: ee22.tcpdoor.net
-  port: 443
-  uuid: 317dcdbd-41cf-48b3-a5a0-70002e0fcd44
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ee22.tcpdoor.net
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: ee22.tcpdoor.net
-- name: 🇪🇪 EE 03 - port
   type: vmess
   server: 158.173.197.6
   port: 11371
@@ -43,7 +29,6 @@ proxy-groups:
   - AUTO
   - 🇪🇪 EE 01 - port
   - 🇪🇪 EE 02 - port
-  - 🇪🇪 EE 03 - port
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -51,6 +36,5 @@ proxy-groups:
   proxies:
   - 🇪🇪 EE 01 - port
   - 🇪🇪 EE 02 - port
-  - 🇪🇪 EE 03 - port
 rules:
 - MATCH,PROXIES
