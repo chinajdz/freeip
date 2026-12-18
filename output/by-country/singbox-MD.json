@@ -8,7 +8,8 @@
         "auto",
         "🇲🇩 MD 01 - port",
         "🇲🇩 MD 02 - port",
-        "🇲🇩 MD 03 - port"
+        "🇲🇩 MD 03 - port",
+        "🇲🇩 MD 04 - port"
       ]
     },
     {
@@ -17,7 +18,8 @@
       "outbounds": [
         "🇲🇩 MD 01 - port",
         "🇲🇩 MD 02 - port",
-        "🇲🇩 MD 03 - port"
+        "🇲🇩 MD 03 - port",
+        "🇲🇩 MD 04 - port"
       ],
       "url": "https://www.google.com/generate_204"
     },
