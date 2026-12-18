@@ -7,7 +7,8 @@
       "outbounds": [
         "auto",
         "🇱🇻 LV 01 - port",
-        "🇱🇻 LV 02 - port"
+        "🇱🇻 LV 02 - port",
+        "🇱🇻 LV 03 - port"
       ]
     },
     {
@@ -15,7 +16,8 @@
       "tag": "auto",
       "outbounds": [
         "🇱🇻 LV 01 - port",
-        "🇱🇻 LV 02 - port"
+        "🇱🇻 LV 02 - port",
+        "🇱🇻 LV 03 - port"
       ],
       "url": "https://www.google.com/generate_204"
     },
