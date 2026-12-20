@@ -8,9 +8,7 @@
         "auto",
         "🇪🇬 EG 01 - port",
         "🇪🇬 EG 02 - port",
-        "🇪🇬 EG 03 - port",
-        "🇪🇬 EG 04 - port",
-        "🇪🇬 EG 05 - port"
+        "🇪🇬 EG 03 - port"
       ]
     },
     {
@@ -19,9 +17,7 @@
       "outbounds": [
         "🇪🇬 EG 01 - port",
         "🇪🇬 EG 02 - port",
-        "🇪🇬 EG 03 - port",
-        "🇪🇬 EG 04 - port",
-        "🇪🇬 EG 05 - port"
+        "🇪🇬 EG 03 - port"
       ],
       "url": "https://www.google.com/generate_204"
     },

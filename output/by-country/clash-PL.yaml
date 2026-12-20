@@ -5,32 +5,28 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇵🇱 PL 01 - port
-  type: vless
-  server: 144.31.171.20
-  port: 443
-  uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
+  type: ss
+  server: 84.20.4.84
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: pl2.omgcloud.ru
 - name: 🇵🇱 PL 02 - port
   type: vless
-  server: 144.31.171.12
+  server: 144.31.171.1
   port: 443
-  uuid: 9c26c094-b48e-4be7-9c91-f960daace09a
+  uuid: aa3a0bcb-41e9-42cf-b083-b1fce7fc950f
   udp: true
   tls: true
   skip-cert-verify: true
   servername: pl2.omgcloud.ru
 - name: 🇵🇱 PL 03 - port
-  type: vless
-  server: 212.189.119.151
-  port: 443
-  uuid: 7b7eb5c3-dc0c-4019-ac34-1aabea0cbe30
+  type: ss
+  server: 178.95.224.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: a7hyvz.qevdul.ir
 - name: 🇵🇱 PL 04 - port
   type: vless
   server: 144.31.171.20
@@ -41,37 +37,24 @@ proxies:
   skip-cert-verify: true
   servername: pl2.omgcloud.ru
 - name: 🇵🇱 PL 05 - port
-  type: vmess
-  server: 178.95.224.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇵🇱 PL 06 - port
-  type: vmess
-  server: 178.95.224.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 178.95.224.15
-- name: 🇵🇱 PL 07 - port
   type: vless
   server: 144.31.171.1
   port: 443
-  uuid: aa3a0bcb-41e9-42cf-b083-b1fce7fc950f
+  uuid: c23c9520-ae93-4380-8328-921fd7bedc5f
   udp: true
   tls: true
   skip-cert-verify: true
   servername: pl2.omgcloud.ru
-- name: 🇵🇱 PL 08 - port
+- name: 🇵🇱 PL 06 - port
+  type: vless
+  server: 144.31.171.12
+  port: 443
+  uuid: 9c26c094-b48e-4be7-9c91-f960daace09a
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: pl2.omgcloud.ru
+- name: 🇵🇱 PL 07 - port
   type: vless
   server: 144.31.171.20
   port: 443
@@ -80,7 +63,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: pl2.omgcloud.ru
-- name: 🇵🇱 PL 09 - port
+- name: 🇵🇱 PL 08 - port
   type: vless
   server: 144.31.171.1
   port: 443
@@ -89,14 +72,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: pl2.omgcloud.ru
-- name: 🇵🇱 PL 10 - port
-  type: ss
-  server: 84.20.4.84
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇵🇱 PL 11 - port
+- name: 🇵🇱 PL 09 - port
   type: vmess
   server: 178.95.224.6
   port: 11371
@@ -107,7 +83,16 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇵🇱 PL 12 - port
+- name: 🇵🇱 PL 10 - port
+  type: vless
+  server: 144.31.171.20
+  port: 443
+  uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: pl2.omgcloud.ru
+- name: 🇵🇱 PL 11 - port
   type: vless
   server: 78.232.5.178
   port: 443
@@ -116,6 +101,15 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: a7hyvz.qevdul.ir
+- name: 🇵🇱 PL 12 - port
+  type: vless
+  server: 144.31.171.20
+  port: 443
+  uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: pl2.omgcloud.ru
 - name: 🇵🇱 PL 13 - port
   type: vless
   server: 78.232.4.205
@@ -146,49 +140,17 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇵🇱 PL 16 - port
-  type: vless
-  server: 78.232.6.168
-  port: 443
-  uuid: 7b7eb5c3-dc0c-4019-ac34-1aabea0cbe30
+  type: vmess
+  server: 178.95.224.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: a7hyvz.qevdul.ir
+  servername: None
 - name: 🇵🇱 PL 17 - port
-  type: ss
-  server: 178.95.224.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇵🇱 PL 18 - port
-  type: vless
-  server: 78.232.4.117
-  port: 443
-  uuid: 7b7eb5c3-dc0c-4019-ac34-1aabea0cbe30
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: a7hyvz.qevdul.ir
-- name: 🇵🇱 PL 19 - port
-  type: vless
-  server: 78.232.2.237
-  port: 443
-  uuid: 7b7eb5c3-dc0c-4019-ac34-1aabea0cbe30
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: a7hyvz.qevdul.ir
-- name: 🇵🇱 PL 20 - port
-  type: vless
-  server: 144.31.171.20
-  port: 443
-  uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: pl2.omgcloud.ru
-- name: 🇵🇱 PL 21 - port
   type: vless
   server: 212.189.119.153
   port: 443
@@ -197,16 +159,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: a7hyvz.qevdul.ir
-- name: 🇵🇱 PL 22 - port
-  type: vless
-  server: 78.232.32.197
-  port: 443
-  uuid: 7b7eb5c3-dc0c-4019-ac34-1aabea0cbe30
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: a7hyvz.qevdul.ir
-- name: 🇵🇱 PL 23 - port
+- name: 🇵🇱 PL 18 - port
   type: vless
   server: 144.31.171.1
   port: 443
@@ -215,35 +168,33 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: pl2.omgcloud.ru
-- name: 🇵🇱 PL 24 - port
-  type: vmess
-  server: 178.95.224.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 178.95.224.8
-- name: 🇵🇱 PL 25 - port
+- name: 🇵🇱 PL 19 - port
   type: vless
-  server: 144.31.171.1
+  server: 78.232.32.197
   port: 443
-  uuid: c23c9520-ae93-4380-8328-921fd7bedc5f
+  uuid: 7b7eb5c3-dc0c-4019-ac34-1aabea0cbe30
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: pl2.omgcloud.ru
-- name: 🇵🇱 PL 26 - port
+  servername: a7hyvz.qevdul.ir
+- name: 🇵🇱 PL 20 - port
   type: vless
-  server: 144.31.171.20
+  server: 212.189.119.151
   port: 443
-  uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
+  uuid: 7b7eb5c3-dc0c-4019-ac34-1aabea0cbe30
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: pl2.omgcloud.ru
+  servername: a7hyvz.qevdul.ir
+- name: 🇵🇱 PL 21 - port
+  type: vless
+  server: 78.232.2.237
+  port: 443
+  uuid: 7b7eb5c3-dc0c-4019-ac34-1aabea0cbe30
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: a7hyvz.qevdul.ir
 proxy-groups:
 - name: PROXIES
   type: select
@@ -270,11 +221,6 @@ proxy-groups:
   - 🇵🇱 PL 19 - port
   - 🇵🇱 PL 20 - port
   - 🇵🇱 PL 21 - port
-  - 🇵🇱 PL 22 - port
-  - 🇵🇱 PL 23 - port
-  - 🇵🇱 PL 24 - port
-  - 🇵🇱 PL 25 - port
-  - 🇵🇱 PL 26 - port
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -301,10 +247,5 @@ proxy-groups:
   - 🇵🇱 PL 19 - port
   - 🇵🇱 PL 20 - port
   - 🇵🇱 PL 21 - port
-  - 🇵🇱 PL 22 - port
-  - 🇵🇱 PL 23 - port
-  - 🇵🇱 PL 24 - port
-  - 🇵🇱 PL 25 - port
-  - 🇵🇱 PL 26 - port
 rules:
 - MATCH,PROXIES

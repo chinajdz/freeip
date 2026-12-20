@@ -32,7 +32,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: None
 - name: 🇦🇺 澳大利亚 (Australia) 04 - port
   type: ss
   server: 158.173.18.209
@@ -50,7 +50,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇦🇺 澳大利亚 (Australia) 06 - port
   type: vmess
   server: 158.173.18.208
@@ -61,7 +61,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: xmfhlpy.com
 - name: 🇦🇺 澳大利亚 (Australia) 07 - port
   type: vmess
   server: 158.173.18.208
@@ -72,15 +72,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇦🇺 澳大利亚 (Australia) 08 - port
-  type: ss
-  server: 158.173.18.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇦🇺 澳大利亚 (Australia) 09 - port
   type: vmess
   server: 158.173.18.208
   port: 1270
@@ -90,7 +83,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 158.173.18.208
+  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -104,7 +97,6 @@ proxy-groups:
   - 🇦🇺 澳大利亚 (Australia) 06 - port
   - 🇦🇺 澳大利亚 (Australia) 07 - port
   - 🇦🇺 澳大利亚 (Australia) 08 - port
-  - 🇦🇺 澳大利亚 (Australia) 09 - port
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -118,6 +110,5 @@ proxy-groups:
   - 🇦🇺 澳大利亚 (Australia) 06 - port
   - 🇦🇺 澳大利亚 (Australia) 07 - port
   - 🇦🇺 澳大利亚 (Australia) 08 - port
-  - 🇦🇺 澳大利亚 (Australia) 09 - port
 rules:
 - MATCH,PROXIES

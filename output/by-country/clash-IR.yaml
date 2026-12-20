@@ -4,31 +4,31 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🌐 其他地区 (Other) 01 - port
+- name: 🇮🇷 IR 01 - port
   type: vless
-  server: 172.66.44.42
-  port: 443
-  uuid: d394eddd-cbc3-4576-8f75-b40bde92d08e
+  server: 194.60.230.149
+  port: 8443
+  uuid: 9955847f-fa71-4179-8123-1a30c275f51a
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: guduz-tmvr.fggf2026.workers.dev
+  servername: uk.safebridge.ir
   network: ws
   ws-opts:
-    path: /stream/DEVCOP/b40bde92d08e/loc-0?ed=2048
+    path: /
     headers:
-      Host: guduz-tmvr.fggf2026.workers.dev
+      Host: uk.safebridge.ir
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🌐 其他地区 (Other) 01 - port
+  - 🇮🇷 IR 01 - port
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
-  - 🌐 其他地区 (Other) 01 - port
+  - 🇮🇷 IR 01 - port
 rules:
 - MATCH,PROXIES
