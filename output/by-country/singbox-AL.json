@@ -6,14 +6,20 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇰🇷 韩国 (South Korea) 01 (家宽) - port"
+        "🇦🇱 AL 01 - port",
+        "🇦🇱 AL 02 - port",
+        "🇦🇱 AL 03 - port",
+        "🇦🇱 AL 04 - port"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇰🇷 韩国 (South Korea) 01 (家宽) - port"
+        "🇦🇱 AL 01 - port",
+        "🇦🇱 AL 02 - port",
+        "🇦🇱 AL 03 - port",
+        "🇦🇱 AL 04 - port"
       ],
       "url": "https://www.google.com/generate_204"
     },
