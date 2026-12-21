@@ -8,7 +8,8 @@
         "auto",
         "🇳🇬 NG 01 - port",
         "🇳🇬 NG 02 - port",
-        "🇳🇬 NG 03 - port"
+        "🇳🇬 NG 03 - port",
+        "🇳🇬 NG 04 - port"
       ]
     },
     {
@@ -17,7 +18,8 @@
       "outbounds": [
         "🇳🇬 NG 01 - port",
         "🇳🇬 NG 02 - port",
-        "🇳🇬 NG 03 - port"
+        "🇳🇬 NG 03 - port",
+        "🇳🇬 NG 04 - port"
       ],
       "url": "https://www.google.com/generate_204"
     },
