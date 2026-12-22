@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: 🇱🇻 LV 01 - port
   type: vmess
-  server: 87.82.206.15
+  server: 87.82.206.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -28,39 +28,6 @@ proxies:
   servername: xmfhlpy.com
 - name: 🇱🇻 LV 03 - port
   type: vmess
-  server: 87.82.206.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 87.82.206.6
-- name: 🇱🇻 LV 04 - port
-  type: vmess
-  server: 87.82.206.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇱🇻 LV 05 - port
-  type: vmess
-  server: 87.82.206.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 87.82.206.17
-- name: 🇱🇻 LV 06 - port
-  type: vmess
   server: 87.82.206.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -70,21 +37,10 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 🇱🇻 LV 07 - port
+- name: 🇱🇻 LV 04 - port
   type: vmess
-  server: 87.82.206.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 87.82.206.8
-- name: 🇱🇻 LV 08 - port
-  type: vmess
-  server: 87.82.206.17
-  port: 1270
+  server: 87.82.206.15
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -101,10 +57,6 @@ proxy-groups:
   - 🇱🇻 LV 02 - port
   - 🇱🇻 LV 03 - port
   - 🇱🇻 LV 04 - port
-  - 🇱🇻 LV 05 - port
-  - 🇱🇻 LV 06 - port
-  - 🇱🇻 LV 07 - port
-  - 🇱🇻 LV 08 - port
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -114,9 +66,5 @@ proxy-groups:
   - 🇱🇻 LV 02 - port
   - 🇱🇻 LV 03 - port
   - 🇱🇻 LV 04 - port
-  - 🇱🇻 LV 05 - port
-  - 🇱🇻 LV 06 - port
-  - 🇱🇻 LV 07 - port
-  - 🇱🇻 LV 08 - port
 rules:
 - MATCH,PROXIES

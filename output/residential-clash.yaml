@@ -4,42 +4,24 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇳🇱 荷兰 (Netherlands) 01 (家宽) - port
-  type: vless
-  server: 162.159.153.4
-  port: 443
-  uuid: f2a73750-3087-48ff-a763-1348c15dce68
+- name: 🇰🇷 韩国 (South Korea) 01 (家宽) - port
+  type: ss
+  server: 115.161.136.145
+  port: 10099
+  cipher: chacha20-ietf-poly1305
+  password: '12242'
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: rAyAn-007.mAxImA.DpDnS.OrG
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: rAyAn-007.mAxImA.DpDnS.OrG
-- name: 🇺🇸 美国 (United States) 02 (家宽) - port
-  type: vless
-  server: 2.27.243.120
-  port: 443
-  uuid: 05b8bddf-ff28-4504-b12a-33df21f52319
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: germanyhetz.onlineblog.ir
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇳🇱 荷兰 (Netherlands) 01 (家宽) - port
-  - 🇺🇸 美国 (United States) 02 (家宽) - port
+  - 🇰🇷 韩国 (South Korea) 01 (家宽) - port
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
-  - 🇳🇱 荷兰 (Netherlands) 01 (家宽) - port
-  - 🇺🇸 美国 (United States) 02 (家宽) - port
+  - 🇰🇷 韩国 (South Korea) 01 (家宽) - port
 rules:
 - MATCH,PROXIES
