@@ -16,16 +16,12 @@ proxies:
   skip-cert-verify: true
   servername: xmfhlpy.com
 - name: 🇱🇰 LK 02 - port
-  type: vmess
-  server: 158.173.246.98
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 95.134.118.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 - name: 🇱🇰 LK 03 - port
   type: vmess
   server: 158.173.246.98
@@ -38,13 +34,6 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇱🇰 LK 04 - port
-  type: ss
-  server: 95.134.118.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇱🇰 LK 05 - port
   type: vmess
   server: 158.173.246.98
   port: 11371
@@ -55,18 +44,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇱🇰 LK 06 - port
-  type: vmess
-  server: 95.134.118.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇱🇰 LK 07 - port
+- name: 🇱🇰 LK 05 - port
   type: vmess
   server: 158.173.246.98
   port: 11371
@@ -87,8 +65,6 @@ proxy-groups:
   - 🇱🇰 LK 03 - port
   - 🇱🇰 LK 04 - port
   - 🇱🇰 LK 05 - port
-  - 🇱🇰 LK 06 - port
-  - 🇱🇰 LK 07 - port
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -99,7 +75,5 @@ proxy-groups:
   - 🇱🇰 LK 03 - port
   - 🇱🇰 LK 04 - port
   - 🇱🇰 LK 05 - port
-  - 🇱🇰 LK 06 - port
-  - 🇱🇰 LK 07 - port
 rules:
 - MATCH,PROXIES

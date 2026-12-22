@@ -8,7 +8,8 @@
         "auto",
         "🇦🇷 AR 01 - port",
         "🇦🇷 AR 02 - port",
-        "🇦🇷 AR 03 - port"
+        "🇦🇷 AR 03 - port",
+        "🇦🇷 AR 04 - port"
       ]
     },
     {
@@ -17,7 +18,8 @@
       "outbounds": [
         "🇦🇷 AR 01 - port",
         "🇦🇷 AR 02 - port",
-        "🇦🇷 AR 03 - port"
+        "🇦🇷 AR 03 - port",
+        "🇦🇷 AR 04 - port"
       ],
       "url": "https://www.google.com/generate_204"
     },
