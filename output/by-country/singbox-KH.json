@@ -6,14 +6,20 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇰🇭 KH 01 - port"
+        "🇰🇭 KH 01 - port",
+        "🇰🇭 KH 02 - port",
+        "🇰🇭 KH 03 - port",
+        "🇰🇭 KH 04 - port"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇰🇭 KH 01 - port"
+        "🇰🇭 KH 01 - port",
+        "🇰🇭 KH 02 - port",
+        "🇰🇭 KH 03 - port",
+        "🇰🇭 KH 04 - port"
       ],
       "url": "https://www.google.com/generate_204"
     },
