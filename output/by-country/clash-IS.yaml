@@ -5,6 +5,20 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇮🇸 IS 01 - port
+  type: ss
+  server: 158.173.199.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇮🇸 IS 02 - port
+  type: ss
+  server: 45.133.192.254
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇮🇸 IS 03 - port
   type: vmess
   server: 158.173.199.15
   port: 11371
@@ -15,20 +29,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇮🇸 IS 02 - port
-  type: ss
-  server: 158.173.199.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇮🇸 IS 03 - port
-  type: ss
-  server: 158.173.199.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 - name: 🇮🇸 IS 04 - port
   type: vmess
   server: 158.173.199.8
@@ -42,14 +42,7 @@ proxies:
   servername: xmfhlpy.com
 - name: 🇮🇸 IS 05 - port
   type: ss
-  server: 158.173.199.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇮🇸 IS 06 - port
-  type: ss
-  server: 45.133.192.254
+  server: 158.173.199.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -64,7 +57,6 @@ proxy-groups:
   - 🇮🇸 IS 03 - port
   - 🇮🇸 IS 04 - port
   - 🇮🇸 IS 05 - port
-  - 🇮🇸 IS 06 - port
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -75,6 +67,5 @@ proxy-groups:
   - 🇮🇸 IS 03 - port
   - 🇮🇸 IS 04 - port
   - 🇮🇸 IS 05 - port
-  - 🇮🇸 IS 06 - port
 rules:
 - MATCH,PROXIES
