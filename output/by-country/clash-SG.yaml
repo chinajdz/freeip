@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: 🇸🇬 新加坡 (Singapore) 01 - port
   type: vmess
-  server: 178.83.114.51
+  server: 178.83.114.96
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -14,21 +14,20 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇸🇬 新加坡 (Singapore) 02 - port
   type: vmess
-  server: 178.83.114.114
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  server: 149.88.23.207
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
   alterId: 0
   cipher: auto
   udp: true
-  tls: true
+  tls: false
   skip-cert-verify: true
-  servername: ''
 - name: 🇸🇬 新加坡 (Singapore) 03 - port
   type: vmess
-  server: 178.83.114.42
+  server: 178.83.114.96
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -39,18 +38,18 @@ proxies:
   servername: ''
 - name: 🇸🇬 新加坡 (Singapore) 04 - port
   type: vmess
-  server: 158.173.142.208
-  port: 1270
+  server: 178.83.114.69
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇸🇬 新加坡 (Singapore) 05 - port
   type: vmess
-  server: 158.173.142.208
+  server: 178.83.114.107
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -58,7 +57,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: ''
 - name: 🇸🇬 新加坡 (Singapore) 06 - port
   type: vmess
   server: 178.83.114.51
@@ -80,40 +79,18 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 178.83.114.60
+  servername: ''
 - name: 🇸🇬 新加坡 (Singapore) 08 - port
-  type: vmess
-  server: 178.83.114.44
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇸🇬 新加坡 (Singapore) 09 - port
   type: ss
-  server: 158.173.142.9
+  server: 149.88.106.74
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇸🇬 新加坡 (Singapore) 10 - port
+- name: 🇸🇬 新加坡 (Singapore) 09 - port
   type: vmess
-  server: 149.88.107.51
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇸🇬 新加坡 (Singapore) 11 - port
-  type: vmess
-  server: 178.83.114.107
-  port: 1270
+  server: 178.83.114.69
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -121,7 +98,46 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇸🇬 新加坡 (Singapore) 10 - port
+  type: vmess
+  server: 178.83.114.78
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇬 新加坡 (Singapore) 11 - port
+  type: ss
+  server: 149.88.107.74
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: 🇸🇬 新加坡 (Singapore) 12 - port
+  type: vmess
+  server: 178.83.114.105
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇸🇬 新加坡 (Singapore) 13 - port
+  type: vmess
+  server: 149.88.23.202
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇸🇬 新加坡 (Singapore) 14 - port
   type: vmess
   server: 178.83.114.42
   port: 11371
@@ -132,41 +148,23 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 13 - port
-  type: vmess
-  server: 178.83.114.89
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇸🇬 新加坡 (Singapore) 14 - port
-  type: vmess
-  server: 158.173.142.208
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
 - name: 🇸🇬 新加坡 (Singapore) 15 - port
-  type: vmess
-  server: 149.88.23.202
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
+  type: vless
+  server: 104.17.70.206
+  port: 8443
+  uuid: bb92a111-892e-48a9-ab64-18e263edd643
   udp: true
-  tls: false
+  tls: true
   skip-cert-verify: true
+  servername: freenettunneling.sahanwickraramasinghe.tech
+  network: ws
+  ws-opts:
+    path: /?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560
+    headers:
+      Host: freenettunneling.sahanwickraramasinghe.tech
 - name: 🇸🇬 新加坡 (Singapore) 16 - port
   type: vmess
-  server: 178.83.114.33
+  server: 178.83.114.105
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -177,7 +175,7 @@ proxies:
   servername: ''
 - name: 🇸🇬 新加坡 (Singapore) 17 - port
   type: vmess
-  server: 178.83.114.87
+  server: 178.83.114.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -188,7 +186,7 @@ proxies:
   servername: ''
 - name: 🇸🇬 新加坡 (Singapore) 18 - port
   type: vmess
-  server: 178.83.114.114
+  server: 178.83.114.24
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -199,18 +197,18 @@ proxies:
   servername: ''
 - name: 🇸🇬 新加坡 (Singapore) 19 - port
   type: vmess
-  server: 178.83.114.42
-  port: 11371
+  server: 178.83.114.26
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 178.83.114.42
+  servername: xmfhlpy.com
 - name: 🇸🇬 新加坡 (Singapore) 20 - port
   type: vmess
-  server: 178.83.114.87
+  server: 178.83.114.96
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -220,32 +218,8 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇸🇬 新加坡 (Singapore) 21 - port
-  type: vless
-  server: 104.19.0.1
-  port: 443
-  uuid: 54b0b6d1-c378-47ae-b4f7-b1755bd6c63a
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: orc.a56.me
-  network: ws
-  ws-opts:
-    path: /cdnws
-    headers:
-      Host: orc.a56.me
-- name: 🇸🇬 新加坡 (Singapore) 22 - port
   type: vmess
-  server: 149.88.23.207
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇸🇬 新加坡 (Singapore) 23 - port
-  type: vmess
-  server: 178.83.114.105
+  server: 178.83.114.60
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -254,16 +228,45 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 24 - port
-  type: ss
-  server: 149.88.106.73
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇸🇬 新加坡 (Singapore) 22 - port
+  type: vmess
+  server: 178.83.114.71
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇬 新加坡 (Singapore) 23 - port
+  type: vless
+  server: 172.66.40.229
+  port: 2096
+  uuid: 4574ff5c-01b6-4eb2-a32a-aaaef69a3d62
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: freenettunneling.sahanwickraramasinghe.tech
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: freenettunneling.sahanwickraramasinghe.tech
+- name: 🇸🇬 新加坡 (Singapore) 24 - port
+  type: vmess
+  server: 178.83.114.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
 - name: 🇸🇬 新加坡 (Singapore) 25 - port
   type: vmess
-  server: 178.83.114.62
+  server: 178.83.114.71
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -274,38 +277,6 @@ proxies:
   servername: ''
 - name: 🇸🇬 新加坡 (Singapore) 26 - port
   type: vmess
-  server: 149.88.23.202
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇸🇬 新加坡 (Singapore) 27 - port
-  type: vmess
-  server: 178.83.114.35
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇸🇬 新加坡 (Singapore) 28 - port
-  type: vmess
-  server: 178.83.114.60
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 29 - port
-  type: vmess
   server: 178.83.114.105
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -315,6 +286,35 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇸🇬 新加坡 (Singapore) 27 - port
+  type: ss
+  server: 149.88.106.74
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇸🇬 新加坡 (Singapore) 28 - port
+  type: vmess
+  server: 178.83.114.69
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇸🇬 新加坡 (Singapore) 29 - port
+  type: vmess
+  server: 178.83.114.42
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
 - name: 🇸🇬 新加坡 (Singapore) 30 - port
   type: vmess
   server: 178.83.114.62
@@ -325,10 +325,10 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇸🇬 新加坡 (Singapore) 31 - port
   type: vmess
-  server: 178.83.114.89
+  server: 178.83.114.26
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -339,7 +339,7 @@ proxies:
   servername: ''
 - name: 🇸🇬 新加坡 (Singapore) 32 - port
   type: vmess
-  server: 178.83.114.107
+  server: 178.83.114.44
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -350,19 +350,8 @@ proxies:
   servername: ''
 - name: 🇸🇬 新加坡 (Singapore) 33 - port
   type: vmess
-  server: 178.83.114.107
+  server: 178.83.114.71
   port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇸🇬 新加坡 (Singapore) 34 - port
-  type: vmess
-  server: 178.83.114.87
-  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -370,16 +359,16 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 35 - port
+- name: 🇸🇬 新加坡 (Singapore) 34 - port
   type: ss
-  server: 149.88.107.47
+  server: 149.88.106.73
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇸🇬 新加坡 (Singapore) 36 - port
+- name: 🇸🇬 新加坡 (Singapore) 35 - port
   type: vmess
-  server: 178.83.114.53
+  server: 178.83.114.89
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -388,9 +377,19 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
+- name: 🇸🇬 新加坡 (Singapore) 36 - port
+  type: vmess
+  server: 149.88.23.207
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
 - name: 🇸🇬 新加坡 (Singapore) 37 - port
   type: vmess
-  server: 178.83.114.96
+  server: 178.83.114.69
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -401,8 +400,8 @@ proxies:
   servername: xmfhlpy.com
 - name: 🇸🇬 新加坡 (Singapore) 38 - port
   type: vmess
-  server: 178.83.114.42
-  port: 11371
+  server: 178.83.114.80
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -412,7 +411,7 @@ proxies:
   servername: ''
 - name: 🇸🇬 新加坡 (Singapore) 39 - port
   type: vmess
-  server: 178.83.114.69
+  server: 178.83.114.114
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -423,19 +422,18 @@ proxies:
   servername: ''
 - name: 🇸🇬 新加坡 (Singapore) 40 - port
   type: vmess
-  server: 178.83.114.78
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  server: 149.88.23.202
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
   alterId: 0
   cipher: auto
   udp: true
-  tls: true
+  tls: false
   skip-cert-verify: true
-  servername: ''
 - name: 🇸🇬 新加坡 (Singapore) 41 - port
   type: vmess
-  server: 178.83.114.17
-  port: 1270
+  server: 178.83.114.114
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -445,6 +443,26 @@ proxies:
   servername: ''
 - name: 🇸🇬 新加坡 (Singapore) 42 - port
   type: vmess
+  server: 149.88.23.202
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇸🇬 新加坡 (Singapore) 43 - port
+  type: vmess
+  server: 149.88.23.207
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇸🇬 新加坡 (Singapore) 44 - port
+  type: vmess
   server: 178.83.114.33
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -453,32 +471,10 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 178.83.114.33
-- name: 🇸🇬 新加坡 (Singapore) 43 - port
-  type: vmess
-  server: 178.83.114.62
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
   servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 44 - port
-  type: vmess
-  server: 178.83.114.105
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
 - name: 🇸🇬 新加坡 (Singapore) 45 - port
   type: vmess
-  server: 178.83.114.80
+  server: 178.83.114.89
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -489,8 +485,8 @@ proxies:
   servername: ''
 - name: 🇸🇬 新加坡 (Singapore) 46 - port
   type: vmess
-  server: 178.83.114.44
-  port: 1270
+  server: 178.83.114.15
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -500,35 +496,6 @@ proxies:
   servername: xmfhlpy.com
 - name: 🇸🇬 新加坡 (Singapore) 47 - port
   type: vmess
-  server: 178.83.114.116
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 178.83.114.116
-- name: 🇸🇬 新加坡 (Singapore) 48 - port
-  type: vmess
-  server: 178.83.114.114
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇸🇬 新加坡 (Singapore) 49 - port
-  type: ss
-  server: 149.88.106.73
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇸🇬 新加坡 (Singapore) 50 - port
-  type: vmess
   server: 178.83.114.35
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -537,168 +504,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 51 - port
-  type: vmess
-  server: 178.83.114.71
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 52 - port
-  type: vmess
-  server: 178.83.114.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 53 - port
-  type: vmess
-  server: 178.83.114.96
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 54 - port
-  type: vmess
-  server: 178.83.114.105
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 55 - port
-  type: vmess
-  server: 178.83.114.114
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇸🇬 新加坡 (Singapore) 56 - port
-  type: vmess
-  server: 178.83.114.71
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 57 - port
-  type: vmess
-  server: 158.173.142.208
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 58 - port
-  type: vmess
-  server: 178.83.114.114
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 178.83.114.114
-- name: 🇸🇬 新加坡 (Singapore) 59 - port
-  type: vmess
-  server: 178.83.114.51
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 60 - port
-  type: vmess
-  server: 149.88.23.202
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇸🇬 新加坡 (Singapore) 61 - port
-  type: ss
-  server: 149.88.107.53
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇸🇬 新加坡 (Singapore) 62 - port
-  type: vmess
-  server: 178.83.114.71
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 63 - port
-  type: vmess
-  server: 178.83.114.53
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 64 - port
-  type: vmess
-  server: 158.173.142.208
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 65 - port
-  type: vmess
-  server: 178.83.114.62
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇸🇬 新加坡 (Singapore) 66 - port
+  servername: None
+- name: 🇸🇬 新加坡 (Singapore) 48 - port
   type: vmess
   server: 178.83.114.87
   port: 11371
@@ -709,37 +516,17 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 178.83.114.87
-- name: 🇸🇬 新加坡 (Singapore) 67 - port
-  type: vmess
-  server: 149.88.23.207
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇸🇬 新加坡 (Singapore) 68 - port
-  type: vmess
-  server: 149.88.23.207
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇸🇬 新加坡 (Singapore) 69 - port
+- name: 🇸🇬 新加坡 (Singapore) 49 - port
   type: ss
-  server: 149.88.106.83
+  server: 158.173.142.209
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇸🇬 新加坡 (Singapore) 70 - port
+- name: 🇸🇬 新加坡 (Singapore) 50 - port
   type: vmess
-  server: 178.83.114.35
-  port: 1270
+  server: 178.83.114.15
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -747,7 +534,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 71 - port
+- name: 🇸🇬 新加坡 (Singapore) 51 - port
   type: vmess
   server: 178.83.114.60
   port: 11371
@@ -757,18 +544,19 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇸🇬 新加坡 (Singapore) 72 - port
+  servername: ''
+- name: 🇸🇬 新加坡 (Singapore) 52 - port
   type: vmess
-  server: 149.88.23.202
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  server: 158.173.142.208
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
-  tls: false
+  tls: true
   skip-cert-verify: true
-- name: 🇸🇬 新加坡 (Singapore) 73 - port
+  servername: ''
+- name: 🇸🇬 新加坡 (Singapore) 53 - port
   type: vmess
   server: 178.83.114.89
   port: 1270
@@ -779,124 +567,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 74 - port
-  type: vmess
-  server: 178.83.114.80
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇸🇬 新加坡 (Singapore) 75 - port
-  type: vmess
-  server: 178.83.114.44
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 76 - port
-  type: vmess
-  server: 178.83.114.62
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 77 - port
-  type: vmess
-  server: 178.83.114.87
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇸🇬 新加坡 (Singapore) 78 - port
-  type: vmess
-  server: 178.83.114.69
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 79 - port
-  type: ss
-  server: 149.88.107.74
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇸🇬 新加坡 (Singapore) 80 - port
-  type: vmess
-  server: 149.88.107.51
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 81 - port
-  type: vmess
-  server: 178.83.114.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 82 - port
-  type: vmess
-  server: 178.83.114.105
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇸🇬 新加坡 (Singapore) 83 - port
-  type: vmess
-  server: 149.88.107.38
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 84 - port
-  type: vmess
-  server: 178.83.114.78
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 85 - port
+- name: 🇸🇬 新加坡 (Singapore) 54 - port
   type: vmess
   server: 178.83.114.114
   port: 11371
@@ -907,9 +578,9 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 🇸🇬 新加坡 (Singapore) 86 - port
+- name: 🇸🇬 新加坡 (Singapore) 55 - port
   type: vmess
-  server: 178.83.114.33
+  server: 178.83.114.42
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -918,7 +589,91 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 87 - port
+- name: 🇸🇬 新加坡 (Singapore) 56 - port
+  type: vmess
+  server: 178.83.114.24
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇬 新加坡 (Singapore) 57 - port
+  type: vmess
+  server: 178.83.114.42
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇬 新加坡 (Singapore) 58 - port
+  type: vmess
+  server: 149.88.107.38
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇬 新加坡 (Singapore) 59 - port
+  type: ss
+  server: 149.88.107.74
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇸🇬 新加坡 (Singapore) 60 - port
+  type: vmess
+  server: 178.83.114.114
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇸🇬 新加坡 (Singapore) 61 - port
+  type: vmess
+  server: 178.83.114.24
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇬 新加坡 (Singapore) 62 - port
+  type: vmess
+  server: 178.83.114.89
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇸🇬 新加坡 (Singapore) 63 - port
+  type: vmess
+  server: 178.83.114.62
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇸🇬 新加坡 (Singapore) 64 - port
   type: vmess
   server: 178.83.114.15
   port: 11371
@@ -929,10 +684,10 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 88 - port
+- name: 🇸🇬 新加坡 (Singapore) 65 - port
   type: vmess
-  server: 178.83.114.33
-  port: 11371
+  server: 178.83.114.35
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -940,10 +695,20 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 🇸🇬 新加坡 (Singapore) 89 - port
+- name: 🇸🇬 新加坡 (Singapore) 66 - port
   type: vmess
-  server: 178.83.114.69
-  port: 11371
+  server: 149.88.23.207
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇸🇬 新加坡 (Singapore) 67 - port
+  type: vmess
+  server: 178.83.114.107
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -951,17 +716,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 90 - port
-  type: vmess
-  server: 195.133.135.238
-  port: 10086
-  uuid: b831381d-6324-4d53-ad4f-8cda48b30811
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇸🇬 新加坡 (Singapore) 91 - port
+- name: 🇸🇬 新加坡 (Singapore) 68 - port
   type: vmess
   server: 178.83.114.98
   port: 1270
@@ -972,372 +727,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 92 - port
-  type: vmess
-  server: 178.83.114.107
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇸🇬 新加坡 (Singapore) 93 - port
-  type: vmess
-  server: 178.83.114.33
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 94 - port
-  type: ss
-  server: 149.88.106.74
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇸🇬 新加坡 (Singapore) 95 - port
-  type: vmess
-  server: 178.83.114.80
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇸🇬 新加坡 (Singapore) 96 - port
-  type: vmess
-  server: 178.83.114.53
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 97 - port
-  type: vmess
-  server: 178.83.114.80
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇸🇬 新加坡 (Singapore) 98 - port
-  type: vmess
-  server: 178.83.114.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇸🇬 新加坡 (Singapore) 99 - port
-  type: vmess
-  server: 178.83.114.96
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 100 - port
-  type: vmess
-  server: 158.173.142.208
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 158.173.142.208
-- name: 🇸🇬 新加坡 (Singapore) 101 - port
-  type: vmess
-  server: 178.83.114.26
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇸🇬 新加坡 (Singapore) 102 - port
-  type: vmess
-  server: 178.83.114.26
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 103 - port
-  type: ss
-  server: 149.88.107.74
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇸🇬 新加坡 (Singapore) 104 - port
-  type: vmess
-  server: 178.83.114.26
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 105 - port
-  type: vmess
-  server: 178.83.114.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 106 - port
-  type: vmess
-  server: 178.83.114.62
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇸🇬 新加坡 (Singapore) 107 - port
-  type: vmess
-  server: 178.83.114.53
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 108 - port
-  type: vmess
-  server: 178.83.114.35
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇸🇬 新加坡 (Singapore) 109 - port
-  type: vmess
-  server: 178.83.114.89
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 110 - port
-  type: vmess
-  server: 178.83.114.105
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇸🇬 新加坡 (Singapore) 111 - port
-  type: vmess
-  server: 158.173.142.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 112 - port
-  type: vmess
-  server: 158.173.142.208
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 113 - port
-  type: vmess
-  server: 178.83.114.26
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 114 - port
-  type: vmess
-  server: 178.83.114.96
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 178.83.114.96
-- name: 🇸🇬 新加坡 (Singapore) 115 - port
-  type: vmess
-  server: 149.88.107.38
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 116 - port
-  type: vmess
-  server: 178.83.114.116
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 117 - port
-  type: vmess
-  server: 149.88.23.202
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇸🇬 新加坡 (Singapore) 118 - port
-  type: vmess
-  server: 178.83.114.35
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇸🇬 新加坡 (Singapore) 119 - port
-  type: vmess
-  server: 178.83.114.69
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 120 - port
-  type: vmess
-  server: 178.83.114.62
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 121 - port
-  type: vmess
-  server: 158.173.142.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇸🇬 新加坡 (Singapore) 122 - port
-  type: vmess
-  server: 178.83.114.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 123 - port
-  type: vmess
-  server: 178.83.114.24
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 124 - port
-  type: vmess
-  server: 178.83.114.24
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 125 - port
-  type: vmess
-  server: 178.83.114.42
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇸🇬 新加坡 (Singapore) 126 - port
+- name: 🇸🇬 新加坡 (Singapore) 69 - port
   type: vmess
   server: 178.83.114.114
   port: 11371
@@ -1348,18 +738,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 127 - port
-  type: vmess
-  server: 158.173.142.208
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 128 - port
+- name: 🇸🇬 新加坡 (Singapore) 70 - port
   type: vmess
   server: 178.83.114.17
   port: 1270
@@ -1369,10 +748,21 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
-- name: 🇸🇬 新加坡 (Singapore) 129 - port
+  servername: ''
+- name: 🇸🇬 新加坡 (Singapore) 71 - port
   type: vmess
-  server: 149.88.107.51
+  server: 178.83.114.42
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇸🇬 新加坡 (Singapore) 72 - port
+  type: vmess
+  server: 178.83.114.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -1381,16 +771,38 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 130 - port
+- name: 🇸🇬 新加坡 (Singapore) 73 - port
+  type: vmess
+  server: 178.83.114.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇬 新加坡 (Singapore) 74 - port
+  type: vmess
+  server: 178.83.114.26
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇸🇬 新加坡 (Singapore) 75 - port
   type: ss
-  server: 158.173.142.209
+  server: 149.88.107.47
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇸🇬 新加坡 (Singapore) 131 - port
+- name: 🇸🇬 新加坡 (Singapore) 76 - port
   type: vmess
-  server: 178.83.114.17
+  server: 178.83.114.35
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -1398,19 +810,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇸🇬 新加坡 (Singapore) 132 - port
-  type: vmess
-  server: 178.83.114.89
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇸🇬 新加坡 (Singapore) 133 - port
+  servername: ''
+- name: 🇸🇬 新加坡 (Singapore) 77 - port
   type: vmess
   server: 178.83.114.15
   port: 11371
@@ -1420,11 +821,21 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇸🇬 新加坡 (Singapore) 134 - port
+  servername: ''
+- name: 🇸🇬 新加坡 (Singapore) 78 - port
   type: vmess
-  server: 178.83.114.96
-  port: 11371
+  server: 149.88.23.202
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇸🇬 新加坡 (Singapore) 79 - port
+  type: vmess
+  server: 178.83.114.116
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -1432,7 +843,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 135 - port
+- name: 🇸🇬 新加坡 (Singapore) 80 - port
   type: vmess
   server: 178.83.114.80
   port: 1270
@@ -1443,7 +854,138 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 136 - port
+- name: 🇸🇬 新加坡 (Singapore) 81 - port
+  type: vmess
+  server: 158.173.142.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇸🇬 新加坡 (Singapore) 82 - port
+  type: vmess
+  server: 178.83.114.69
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇬 新加坡 (Singapore) 83 - port
+  type: vmess
+  server: 178.83.114.71
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇸🇬 新加坡 (Singapore) 84 - port
+  type: vmess
+  server: 158.173.142.208
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇬 新加坡 (Singapore) 85 - port
+  type: vmess
+  server: 158.173.142.208
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇸🇬 新加坡 (Singapore) 86 - port
+  type: vmess
+  server: 178.83.114.96
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇬 新加坡 (Singapore) 87 - port
+  type: vmess
+  server: 158.173.142.208
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇬 新加坡 (Singapore) 88 - port
+  type: vmess
+  server: 178.83.114.26
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇸🇬 新加坡 (Singapore) 89 - port
+  type: vmess
+  server: 149.88.23.207
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇸🇬 新加坡 (Singapore) 90 - port
+  type: vmess
+  server: 158.173.142.208
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇸🇬 新加坡 (Singapore) 91 - port
+  type: vmess
+  server: 178.83.114.53
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇬 新加坡 (Singapore) 92 - port
+  type: vmess
+  server: 178.83.114.53
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇬 新加坡 (Singapore) 93 - port
   type: vmess
   server: 178.83.114.53
   port: 1270
@@ -1454,9 +996,31 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 🇸🇬 新加坡 (Singapore) 137 - port
+- name: 🇸🇬 新加坡 (Singapore) 94 - port
   type: vmess
-  server: 178.83.114.24
+  server: 178.83.114.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇸🇬 新加坡 (Singapore) 95 - port
+  type: vmess
+  server: 149.88.107.51
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇬 新加坡 (Singapore) 96 - port
+  type: vmess
+  server: 178.83.114.87
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -1465,6 +1029,431 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇸🇬 新加坡 (Singapore) 97 - port
+  type: vmess
+  server: 178.83.114.53
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇸🇬 新加坡 (Singapore) 98 - port
+  type: vless
+  server: 172.104.58.226
+  port: 443
+  uuid: b57c4221-a838-408c-8ca6-2e7ca1329ae1
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: freenettunneling.sahanwickraramasinghe.tech
+- name: 🇸🇬 新加坡 (Singapore) 99 - port
+  type: vmess
+  server: 178.83.114.80
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇸🇬 新加坡 (Singapore) 100 - port
+  type: vmess
+  server: 178.83.114.87
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇬 新加坡 (Singapore) 101 - port
+  type: vmess
+  server: 149.88.23.207
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇸🇬 新加坡 (Singapore) 102 - port
+  type: vmess
+  server: 149.88.107.51
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇸🇬 新加坡 (Singapore) 103 - port
+  type: vmess
+  server: 178.83.114.80
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇸🇬 新加坡 (Singapore) 104 - port
+  type: ss
+  server: 149.88.107.47
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇸🇬 新加坡 (Singapore) 105 - port
+  type: vmess
+  server: 178.83.114.107
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇬 新加坡 (Singapore) 106 - port
+  type: vmess
+  server: 178.83.114.44
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇬 新加坡 (Singapore) 107 - port
+  type: vmess
+  server: 178.83.114.26
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇬 新加坡 (Singapore) 108 - port
+  type: vmess
+  server: 178.83.114.62
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇸🇬 新加坡 (Singapore) 109 - port
+  type: vmess
+  server: 149.88.107.51
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇸🇬 新加坡 (Singapore) 110 - port
+  type: ss
+  server: 149.88.106.83
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇸🇬 新加坡 (Singapore) 111 - port
+  type: vmess
+  server: 178.83.114.26
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇬 新加坡 (Singapore) 112 - port
+  type: vmess
+  server: 178.83.114.60
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇸🇬 新加坡 (Singapore) 113 - port
+  type: vmess
+  server: 178.83.114.78
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇬 新加坡 (Singapore) 114 - port
+  type: vmess
+  server: 178.83.114.35
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇸🇬 新加坡 (Singapore) 115 - port
+  type: vmess
+  server: 158.173.142.208
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇬 新加坡 (Singapore) 116 - port
+  type: vmess
+  server: 178.83.114.33
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇬 新加坡 (Singapore) 117 - port
+  type: vmess
+  server: 178.83.114.62
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇬 新加坡 (Singapore) 118 - port
+  type: vmess
+  server: 178.83.114.44
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇸🇬 新加坡 (Singapore) 119 - port
+  type: vmess
+  server: 149.88.107.38
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇬 新加坡 (Singapore) 120 - port
+  type: ss
+  server: 158.173.142.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇸🇬 新加坡 (Singapore) 121 - port
+  type: vmess
+  server: 178.83.114.33
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇸🇬 新加坡 (Singapore) 122 - port
+  type: vmess
+  server: 149.88.23.207
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇸🇬 新加坡 (Singapore) 123 - port
+  type: vmess
+  server: 158.173.142.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇬 新加坡 (Singapore) 124 - port
+  type: ss
+  server: 149.88.107.42
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇸🇬 新加坡 (Singapore) 125 - port
+  type: vmess
+  server: 178.83.114.51
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇬 新加坡 (Singapore) 126 - port
+  type: vmess
+  server: 149.88.23.207
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇸🇬 新加坡 (Singapore) 127 - port
+  type: ss
+  server: 158.173.142.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇸🇬 新加坡 (Singapore) 128 - port
+  type: vmess
+  server: 178.83.114.98
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇬 新加坡 (Singapore) 129 - port
+  type: vless
+  server: 104.17.70.206
+  port: 8443
+  uuid: bb92a111-892e-48a9-ab64-18e263edd643
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: freenettunneling.sahanwickraramasinghe.tech
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: freenettunneling.sahanwickraramasinghe.tech
+- name: 🇸🇬 新加坡 (Singapore) 130 - port
+  type: vless
+  server: 103.106.229.177
+  port: 21003
+  uuid: 67952583-8572-42e1-943d-0602794f885b
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+- name: 🇸🇬 新加坡 (Singapore) 131 - port
+  type: vmess
+  server: 178.83.114.98
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇬 新加坡 (Singapore) 132 - port
+  type: ss
+  server: 158.173.142.209
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇸🇬 新加坡 (Singapore) 133 - port
+  type: vmess
+  server: 178.83.114.53
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇬 新加坡 (Singapore) 134 - port
+  type: vmess
+  server: 158.173.142.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇬 新加坡 (Singapore) 135 - port
+  type: vmess
+  server: 178.83.114.33
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇬 新加坡 (Singapore) 136 - port
+  type: vmess
+  server: 178.83.114.114
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇸🇬 新加坡 (Singapore) 137 - port
+  type: vmess
+  server: 195.133.135.238
+  port: 10086
+  uuid: b831381d-6324-4d53-ad4f-8cda48b30811
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
   type: select

@@ -6,75 +6,46 @@ log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - port
   type: vless
-  server: 104.16.230.132
+  server: 172.67.74.177
   port: 443
-  uuid: 73cb2e66-0fe3-463d-96b5-ddc2ffbb7050
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: lay-prairie-corporation-lines.trycloudflare.com
+  servername: xx.jimobenpao.com
   network: ws
   ws-opts:
-    path: /AXiiovrXQp
+    path: /
     headers:
-      Host: lay-prairie-corporation-lines.trycloudflare.com
+      Host: xx.jimobenpao.com
 - name: 🌐 其他地区 (Other) 02 - port
   type: vless
-  server: 162.159.249.219
+  server: 104.18.93.7
   port: 443
-  uuid: b538377e-c372-414d-bd02-becfed21852f
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: shazam.wbciran.com
+  servername: xx.jimobenpao.com
   network: ws
   ws-opts:
-    path: /trn7TJz
+    path: /
     headers:
-      Host: shazam.wbciran.com
+      Host: xx.jimobenpao.com
 - name: 🌐 其他地区 (Other) 03 - port
-  type: vmess
-  server: 104.17.147.222
-  port: 80
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /ws?ed=2048
-    headers:
-      Host: vmess.lbw666.dpdns.org
-- name: 🌐 其他地区 (Other) 04 - port
-  type: vmess
-  server: 104.17.0.1
-  port: 80
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /ws?ed=2048
-    headers:
-      Host: vmess.lbw666.dpdns.org
-- name: 🌐 其他地区 (Other) 05 - port
   type: vless
-  server: eu02.123450908.xyz
-  port: 2052
-  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
+  server: 104.25.240.209
+  port: 443
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
-  tls: false
+  tls: true
   skip-cert-verify: true
+  servername: xx.jimobenpao.com
   network: ws
   ws-opts:
-    path: /rain1226
+    path: /
     headers:
-      Host: eu02.123450908.xyz
+      Host: xx.jimobenpao.com
 proxy-groups:
 - name: PROXIES
   type: select
@@ -83,8 +54,6 @@ proxy-groups:
   - 🌐 其他地区 (Other) 01 - port
   - 🌐 其他地区 (Other) 02 - port
   - 🌐 其他地区 (Other) 03 - port
-  - 🌐 其他地区 (Other) 04 - port
-  - 🌐 其他地区 (Other) 05 - port
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -93,7 +62,5 @@ proxy-groups:
   - 🌐 其他地区 (Other) 01 - port
   - 🌐 其他地区 (Other) 02 - port
   - 🌐 其他地区 (Other) 03 - port
-  - 🌐 其他地区 (Other) 04 - port
-  - 🌐 其他地区 (Other) 05 - port
 rules:
 - MATCH,PROXIES

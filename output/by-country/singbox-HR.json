@@ -8,9 +8,7 @@
         "auto",
         "🇭🇷 HR 01 - port",
         "🇭🇷 HR 02 - port",
-        "🇭🇷 HR 03 - port",
-        "🇭🇷 HR 04 - port",
-        "🇭🇷 HR 05 - port"
+        "🇭🇷 HR 03 - port"
       ]
     },
     {
@@ -19,9 +17,7 @@
       "outbounds": [
         "🇭🇷 HR 01 - port",
         "🇭🇷 HR 02 - port",
-        "🇭🇷 HR 03 - port",
-        "🇭🇷 HR 04 - port",
-        "🇭🇷 HR 05 - port"
+        "🇭🇷 HR 03 - port"
       ],
       "url": "https://www.google.com/generate_204"
     },

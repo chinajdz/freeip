@@ -29,39 +29,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇵🇱 PL 04 - port
-  type: vmess
-  server: 178.95.224.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 178.95.224.15
-- name: 🇵🇱 PL 05 - port
-  type: vmess
-  server: 178.95.224.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇵🇱 PL 06 - port
-  type: vmess
-  server: 84.20.4.84
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -70,9 +37,6 @@ proxy-groups:
   - 🇵🇱 PL 01 - port
   - 🇵🇱 PL 02 - port
   - 🇵🇱 PL 03 - port
-  - 🇵🇱 PL 04 - port
-  - 🇵🇱 PL 05 - port
-  - 🇵🇱 PL 06 - port
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -81,8 +45,5 @@ proxy-groups:
   - 🇵🇱 PL 01 - port
   - 🇵🇱 PL 02 - port
   - 🇵🇱 PL 03 - port
-  - 🇵🇱 PL 04 - port
-  - 🇵🇱 PL 05 - port
-  - 🇵🇱 PL 06 - port
 rules:
 - MATCH,PROXIES

@@ -6,17 +6,6 @@ log-level: info
 proxies:
 - name: 🇨🇴 CO 01 - port
   type: vmess
-  server: 78.105.114.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 78.105.114.8
-- name: 🇨🇴 CO 02 - port
-  type: vmess
   server: 78.105.114.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -26,7 +15,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇨🇴 CO 03 - port
+- name: 🇨🇴 CO 02 - port
   type: vmess
   server: 78.105.114.15
   port: 11371
@@ -44,7 +33,6 @@ proxy-groups:
   - AUTO
   - 🇨🇴 CO 01 - port
   - 🇨🇴 CO 02 - port
-  - 🇨🇴 CO 03 - port
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -52,6 +40,5 @@ proxy-groups:
   proxies:
   - 🇨🇴 CO 01 - port
   - 🇨🇴 CO 02 - port
-  - 🇨🇴 CO 03 - port
 rules:
 - MATCH,PROXIES
