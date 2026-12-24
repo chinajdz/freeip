@@ -14,18 +14,11 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 147.136.86.8
+  servername: xmfhlpy.com
 - name: 🇳🇵 NP 02 - port
-  type: ss
-  server: 147.136.86.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇳🇵 NP 03 - port
   type: vmess
-  server: 147.136.86.6
-  port: 11371
+  server: 147.136.86.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -33,17 +26,20 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇳🇵 NP 04 - port
-  type: vmess
-  server: 147.136.86.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+- name: 🇳🇵 NP 03 - port
+  type: ss
+  server: 147.136.86.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
+- name: 🇳🇵 NP 04 - port
+  type: ss
+  server: 147.136.86.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: 🇳🇵 NP 05 - port
   type: vmess
   server: 147.136.86.6
@@ -57,17 +53,6 @@ proxies:
   servername: xmfhlpy.com
 - name: 🇳🇵 NP 06 - port
   type: vmess
-  server: 147.136.86.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇳🇵 NP 07 - port
-  type: vmess
   server: 147.136.86.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -76,7 +61,14 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: None
+- name: 🇳🇵 NP 07 - port
+  type: ss
+  server: 147.136.86.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: 🇳🇵 NP 08 - port
   type: vmess
   server: 147.136.86.8
@@ -90,15 +82,15 @@ proxies:
   servername: ''
 - name: 🇳🇵 NP 09 - port
   type: vmess
-  server: 147.136.86.8
-  port: 1270
+  server: 147.136.86.6
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇳🇵 NP 10 - port
   type: vmess
   server: 147.136.86.8
@@ -109,8 +101,19 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 147.136.86.8
 - name: 🇳🇵 NP 11 - port
+  type: vmess
+  server: 147.136.86.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇳🇵 NP 12 - port
   type: vmess
   server: 147.136.86.6
   port: 11371
@@ -121,17 +124,10 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇳🇵 NP 12 - port
-  type: ss
-  server: 147.136.86.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 - name: 🇳🇵 NP 13 - port
   type: vmess
-  server: 147.136.86.6
-  port: 11371
+  server: 147.136.86.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -150,24 +146,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇳🇵 NP 15 - port
-  type: vmess
-  server: 147.136.86.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇳🇵 NP 16 - port
-  type: ss
-  server: 147.136.86.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -187,8 +165,6 @@ proxy-groups:
   - 🇳🇵 NP 12 - port
   - 🇳🇵 NP 13 - port
   - 🇳🇵 NP 14 - port
-  - 🇳🇵 NP 15 - port
-  - 🇳🇵 NP 16 - port
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -208,7 +184,5 @@ proxy-groups:
   - 🇳🇵 NP 12 - port
   - 🇳🇵 NP 13 - port
   - 🇳🇵 NP 14 - port
-  - 🇳🇵 NP 15 - port
-  - 🇳🇵 NP 16 - port
 rules:
 - MATCH,PROXIES

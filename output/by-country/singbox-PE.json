@@ -8,7 +8,8 @@
         "auto",
         "🇵🇪 PE 01 - port",
         "🇵🇪 PE 02 - port",
-        "🇵🇪 PE 03 - port"
+        "🇵🇪 PE 03 - port",
+        "🇵🇪 PE 04 - port"
       ]
     },
     {
@@ -17,7 +18,8 @@
       "outbounds": [
         "🇵🇪 PE 01 - port",
         "🇵🇪 PE 02 - port",
-        "🇵🇪 PE 03 - port"
+        "🇵🇪 PE 03 - port",
+        "🇵🇪 PE 04 - port"
       ],
       "url": "https://www.google.com/generate_204"
     },

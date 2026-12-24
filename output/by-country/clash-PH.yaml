@@ -14,7 +14,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: ''
 - name: 🇵🇭 PH 02 - port
   type: vmess
   server: 217.119.143.10
@@ -25,18 +25,18 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇵🇭 PH 03 - port
   type: vmess
-  server: 217.119.143.10
-  port: 1270
+  server: 217.119.143.8
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇵🇭 PH 04 - port
   type: vmess
   server: 217.119.143.8
@@ -61,19 +61,8 @@ proxies:
   servername: xmfhlpy.com
 - name: 🇵🇭 PH 06 - port
   type: vmess
-  server: 217.119.143.10
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇵🇭 PH 07 - port
-  type: vmess
-  server: 217.119.143.10
-  port: 1270
+  server: 217.119.143.8
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -81,6 +70,13 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇵🇭 PH 07 - port
+  type: ss
+  server: 217.119.143.20
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: 🇵🇭 PH 08 - port
   type: vmess
   server: 217.119.143.10
@@ -91,7 +87,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 217.119.143.10
+  servername: xmfhlpy.com
 - name: 🇵🇭 PH 09 - port
   type: vmess
   server: 217.119.143.8
@@ -102,19 +98,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: 217.119.143.8
 - name: 🇵🇭 PH 10 - port
-  type: vmess
-  server: 217.119.143.8
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇵🇭 PH 11 - port
   type: vmess
   server: 217.119.143.10
   port: 1270
@@ -125,6 +110,17 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇵🇭 PH 11 - port
+  type: vmess
+  server: 217.119.143.8
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
 - name: 🇵🇭 PH 12 - port
   type: vmess
   server: 217.119.143.8
@@ -135,8 +131,19 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 217.119.143.8
+  servername: None
 - name: 🇵🇭 PH 13 - port
+  type: vmess
+  server: 217.119.143.8
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇵🇭 PH 14 - port
   type: vmess
   server: 217.119.143.10
   port: 1270
@@ -147,13 +154,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇵🇭 PH 14 - port
-  type: ss
-  server: 217.119.143.20
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 - name: 🇵🇭 PH 15 - port
   type: vmess
   server: 217.119.143.8
@@ -166,6 +166,50 @@ proxies:
   skip-cert-verify: true
   servername: xmfhlpy.com
 - name: 🇵🇭 PH 16 - port
+  type: vmess
+  server: 217.119.143.10
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇵🇭 PH 17 - port
+  type: vmess
+  server: 217.119.143.10
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 217.119.143.10
+- name: 🇵🇭 PH 18 - port
+  type: vmess
+  server: 217.119.143.10
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇵🇭 PH 19 - port
+  type: vmess
+  server: 217.119.143.8
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇵🇭 PH 20 - port
   type: ss
   server: 217.119.143.11
   port: 19999
@@ -193,6 +237,10 @@ proxy-groups:
   - 🇵🇭 PH 14 - port
   - 🇵🇭 PH 15 - port
   - 🇵🇭 PH 16 - port
+  - 🇵🇭 PH 17 - port
+  - 🇵🇭 PH 18 - port
+  - 🇵🇭 PH 19 - port
+  - 🇵🇭 PH 20 - port
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -214,5 +262,9 @@ proxy-groups:
   - 🇵🇭 PH 14 - port
   - 🇵🇭 PH 15 - port
   - 🇵🇭 PH 16 - port
+  - 🇵🇭 PH 17 - port
+  - 🇵🇭 PH 18 - port
+  - 🇵🇭 PH 19 - port
+  - 🇵🇭 PH 20 - port
 rules:
 - MATCH,PROXIES
