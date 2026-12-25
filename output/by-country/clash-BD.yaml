@@ -5,20 +5,16 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇧🇩 BD 01 - port
-  type: vmess
-  server: 155.117.215.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 155.117.215.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 - name: 🇧🇩 BD 02 - port
   type: vmess
-  server: 155.117.215.8
-  port: 1270
+  server: 155.117.215.15
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -28,8 +24,8 @@ proxies:
   servername: ''
 - name: 🇧🇩 BD 03 - port
   type: vmess
-  server: 155.117.215.17
-  port: 1270
+  server: 155.117.215.15
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -39,8 +35,8 @@ proxies:
   servername: ''
 - name: 🇧🇩 BD 04 - port
   type: vmess
-  server: 155.117.215.15
-  port: 11371
+  server: 155.117.215.17
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -60,35 +56,6 @@ proxies:
   skip-cert-verify: true
   servername: xmfhlpy.com
 - name: 🇧🇩 BD 06 - port
-  type: ss
-  server: 155.117.215.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇧🇩 BD 07 - port
-  type: vmess
-  server: 155.117.215.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇧🇩 BD 08 - port
-  type: vmess
-  server: 155.117.215.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇧🇩 BD 09 - port
   type: vmess
   server: 155.117.215.15
   port: 11371
@@ -99,7 +66,18 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 🇧🇩 BD 10 - port
+- name: 🇧🇩 BD 07 - port
+  type: vmess
+  server: 155.117.215.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇩 BD 08 - port
   type: vmess
   server: 155.117.215.15
   port: 11371
@@ -109,8 +87,52 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
+  servername: 155.117.215.15
+- name: 🇧🇩 BD 09 - port
+  type: vmess
+  server: 155.117.215.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇩 BD 10 - port
+  type: vmess
+  server: 155.117.215.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
   servername: ''
 - name: 🇧🇩 BD 11 - port
+  type: vmess
+  server: 155.117.215.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇩 BD 12 - port
+  type: vmess
+  server: 155.117.215.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇧🇩 BD 13 - port
   type: vmess
   server: 155.117.215.8
   port: 1270
@@ -137,6 +159,8 @@ proxy-groups:
   - 🇧🇩 BD 09 - port
   - 🇧🇩 BD 10 - port
   - 🇧🇩 BD 11 - port
+  - 🇧🇩 BD 12 - port
+  - 🇧🇩 BD 13 - port
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -153,5 +177,7 @@ proxy-groups:
   - 🇧🇩 BD 09 - port
   - 🇧🇩 BD 10 - port
   - 🇧🇩 BD 11 - port
+  - 🇧🇩 BD 12 - port
+  - 🇧🇩 BD 13 - port
 rules:
 - MATCH,PROXIES

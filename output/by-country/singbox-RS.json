@@ -8,7 +8,9 @@
         "auto",
         "🇷🇸 RS 01 - port",
         "🇷🇸 RS 02 - port",
-        "🇷🇸 RS 03 - port"
+        "🇷🇸 RS 03 - port",
+        "🇷🇸 RS 04 - port",
+        "🇷🇸 RS 05 - port"
       ]
     },
     {
@@ -17,7 +19,9 @@
       "outbounds": [
         "🇷🇸 RS 01 - port",
         "🇷🇸 RS 02 - port",
-        "🇷🇸 RS 03 - port"
+        "🇷🇸 RS 03 - port",
+        "🇷🇸 RS 04 - port",
+        "🇷🇸 RS 05 - port"
       ],
       "url": "https://www.google.com/generate_204"
     },
