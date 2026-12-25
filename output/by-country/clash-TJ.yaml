@@ -6,37 +6,37 @@ log-level: info
 proxies:
 - name: 🇹🇯 TJ 01 - port
   type: vmess
-  server: 186.241.190.17
-  port: 1270
+  server: 186.241.190.6
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: ''
 - name: 🇹🇯 TJ 02 - port
   type: vmess
-  server: 186.241.190.8
-  port: 1270
+  server: 186.241.190.15
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: ''
 - name: 🇹🇯 TJ 03 - port
   type: vmess
-  server: 186.241.190.8
-  port: 1270
+  server: 186.241.190.15
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇹🇯 TJ 04 - port
   type: vmess
   server: 186.241.190.8
@@ -47,43 +47,10 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: None
 - name: 🇹🇯 TJ 05 - port
   type: vmess
-  server: 186.241.190.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇹🇯 TJ 06 - port
-  type: vmess
-  server: 186.241.190.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇹🇯 TJ 07 - port
-  type: vmess
-  server: 186.241.190.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇹🇯 TJ 08 - port
-  type: vmess
-  server: 186.241.190.17
+  server: 186.241.190.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -91,7 +58,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -102,9 +69,6 @@ proxy-groups:
   - 🇹🇯 TJ 03 - port
   - 🇹🇯 TJ 04 - port
   - 🇹🇯 TJ 05 - port
-  - 🇹🇯 TJ 06 - port
-  - 🇹🇯 TJ 07 - port
-  - 🇹🇯 TJ 08 - port
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -115,8 +79,5 @@ proxy-groups:
   - 🇹🇯 TJ 03 - port
   - 🇹🇯 TJ 04 - port
   - 🇹🇯 TJ 05 - port
-  - 🇹🇯 TJ 06 - port
-  - 🇹🇯 TJ 07 - port
-  - 🇹🇯 TJ 08 - port
 rules:
 - MATCH,PROXIES

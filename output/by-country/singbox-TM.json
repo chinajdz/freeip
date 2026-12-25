@@ -8,9 +8,7 @@
         "auto",
         "🇹🇲 TM 01 - port",
         "🇹🇲 TM 02 - port",
-        "🇹🇲 TM 03 - port",
-        "🇹🇲 TM 04 - port",
-        "🇹🇲 TM 05 - port"
+        "🇹🇲 TM 03 - port"
       ]
     },
     {
@@ -19,9 +17,7 @@
       "outbounds": [
         "🇹🇲 TM 01 - port",
         "🇹🇲 TM 02 - port",
-        "🇹🇲 TM 03 - port",
-        "🇹🇲 TM 04 - port",
-        "🇹🇲 TM 05 - port"
+        "🇹🇲 TM 03 - port"
       ],
       "url": "https://www.google.com/generate_204"
     },

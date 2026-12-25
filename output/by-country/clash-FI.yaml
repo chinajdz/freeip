@@ -14,13 +14,13 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 107.149.35.6
+  servername: ''
 - name: 🇫🇮 FI 02 - port
   type: ss
-  server: 213.176.92.148
-  port: 40647
-  cipher: aes-256-gcm
-  password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
+  server: 65.109.214.14
+  port: 3036
+  cipher: chacha20-ietf-poly1305
+  password: vUNL2dTsuF-cox1pFoklHZ7_99DfEFei
   udp: true
 - name: 🇫🇮 FI 03 - port
   type: ss
@@ -29,6 +29,31 @@ proxies:
   cipher: chacha20-ietf-poly1305
   password: oEIwqvy6WfbQ6Yze4IOb_16U-obRWY6w
   udp: true
+- name: 🇫🇮 FI 04 - port
+  type: ss
+  server: 107.149.35.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇮 FI 05 - port
+  type: ss
+  server: 213.176.92.148
+  port: 40647
+  cipher: aes-256-gcm
+  password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
+  udp: true
+- name: 🇫🇮 FI 06 - port
+  type: vmess
+  server: 107.149.35.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
 proxy-groups:
 - name: PROXIES
   type: select
@@ -37,6 +62,9 @@ proxy-groups:
   - 🇫🇮 FI 01 - port
   - 🇫🇮 FI 02 - port
   - 🇫🇮 FI 03 - port
+  - 🇫🇮 FI 04 - port
+  - 🇫🇮 FI 05 - port
+  - 🇫🇮 FI 06 - port
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -45,5 +73,8 @@ proxy-groups:
   - 🇫🇮 FI 01 - port
   - 🇫🇮 FI 02 - port
   - 🇫🇮 FI 03 - port
+  - 🇫🇮 FI 04 - port
+  - 🇫🇮 FI 05 - port
+  - 🇫🇮 FI 06 - port
 rules:
 - MATCH,PROXIES
