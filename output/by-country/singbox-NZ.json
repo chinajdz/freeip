@@ -7,7 +7,9 @@
       "outbounds": [
         "auto",
         "🇳🇿 NZ 01 - port",
-        "🇳🇿 NZ 02 - port"
+        "🇳🇿 NZ 02 - port",
+        "🇳🇿 NZ 03 - port",
+        "🇳🇿 NZ 04 - port"
       ]
     },
     {
@@ -15,7 +17,9 @@
       "tag": "auto",
       "outbounds": [
         "🇳🇿 NZ 01 - port",
-        "🇳🇿 NZ 02 - port"
+        "🇳🇿 NZ 02 - port",
+        "🇳🇿 NZ 03 - port",
+        "🇳🇿 NZ 04 - port"
       ],
       "url": "https://www.google.com/generate_204"
     },
