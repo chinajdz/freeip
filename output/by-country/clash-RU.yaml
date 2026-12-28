@@ -34,18 +34,22 @@ proxies:
       Host: cdn.dobrotogether.fun
 - name: 🇷🇺 俄罗斯 (Russia) 03 - port
   type: ss
-  server: 185.184.128.1
-  port: 22
-  cipher: chacha20-ietf-poly1305
-  password: YxcLKKJQXxQYojaF
-  udp: true
-- name: 🇷🇺 俄罗斯 (Russia) 04 - port
-  type: ss
   server: 130.49.189.158
   port: 43558
   cipher: chacha20-ietf-poly1305
   password: LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog=
   udp: true
+- name: 🇷🇺 俄罗斯 (Russia) 04 - port
+  type: vmess
+  server: 136.176.124.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
 - name: 🇷🇺 俄罗斯 (Russia) 05 - port
   type: ss
   server: 136.176.124.9
