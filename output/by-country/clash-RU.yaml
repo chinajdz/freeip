@@ -6,21 +6,21 @@ log-level: info
 proxies:
 - name: 🇷🇺 俄罗斯 (Russia) 01 - port
   type: vless
-  server: cdn.dobrotogether.fun
+  server: 95.129.236.176
   port: 443
   uuid: 00000000-0000-0001-0000-000000000000
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: cdn.dobrotogether.fun
+  servername: cdn.playremote.stream
   network: ws
   ws-opts:
     path: /session-ws
     headers:
-      Host: cdn.dobrotogether.fun
+      Host: cdn.playremote.stream
 - name: 🇷🇺 俄罗斯 (Russia) 02 - port
   type: vless
-  server: 91.215.42.128
+  server: cdn.dobrotogether.fun
   port: 443
   uuid: 00000000-0000-0001-0000-000000000000
   udp: true
@@ -49,8 +49,41 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: 136.176.124.8
 - name: 🇷🇺 俄罗斯 (Russia) 05 - port
+  type: vmess
+  server: 136.176.124.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇷🇺 俄罗斯 (Russia) 06 - port
+  type: vmess
+  server: 136.176.124.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇷🇺 俄罗斯 (Russia) 07 - port
+  type: vmess
+  server: 136.176.124.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 136.176.124.8
+- name: 🇷🇺 俄罗斯 (Russia) 08 - port
   type: ss
   server: 136.176.124.9
   port: 19999
@@ -67,6 +100,9 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 03 - port
   - 🇷🇺 俄罗斯 (Russia) 04 - port
   - 🇷🇺 俄罗斯 (Russia) 05 - port
+  - 🇷🇺 俄罗斯 (Russia) 06 - port
+  - 🇷🇺 俄罗斯 (Russia) 07 - port
+  - 🇷🇺 俄罗斯 (Russia) 08 - port
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -77,5 +113,8 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 03 - port
   - 🇷🇺 俄罗斯 (Russia) 04 - port
   - 🇷🇺 俄罗斯 (Russia) 05 - port
+  - 🇷🇺 俄罗斯 (Russia) 06 - port
+  - 🇷🇺 俄罗斯 (Russia) 07 - port
+  - 🇷🇺 俄罗斯 (Russia) 08 - port
 rules:
 - MATCH,PROXIES

@@ -5,12 +5,16 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇯 TJ 01 - port
-  type: ss
-  server: 186.241.190.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vmess
+  server: 186.241.190.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 186.241.190.17
 - name: 🇹🇯 TJ 02 - port
   type: vmess
   server: 186.241.190.15
@@ -24,17 +28,6 @@ proxies:
   servername: ''
 - name: 🇹🇯 TJ 03 - port
   type: vmess
-  server: 186.241.190.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 186.241.190.17
-- name: 🇹🇯 TJ 04 - port
-  type: vmess
   server: 186.241.190.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -44,18 +37,14 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇹🇯 TJ 05 - port
-  type: vmess
-  server: 186.241.190.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+- name: 🇹🇯 TJ 04 - port
+  type: ss
+  server: 186.241.190.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇹🇯 TJ 06 - port
+- name: 🇹🇯 TJ 05 - port
   type: vmess
   server: 186.241.190.6
   port: 11371
@@ -66,6 +55,17 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 186.241.190.6
+- name: 🇹🇯 TJ 06 - port
+  type: vmess
+  server: 186.241.190.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
