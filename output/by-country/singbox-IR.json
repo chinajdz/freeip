@@ -6,14 +6,18 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇺🇸 美国 (United States) 01 (家宽) - port"
+        "🇮🇷 IR 01 - port",
+        "🇮🇷 IR 02 - port",
+        "🇮🇷 IR 03 - port"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇺🇸 美国 (United States) 01 (家宽) - port"
+        "🇮🇷 IR 01 - port",
+        "🇮🇷 IR 02 - port",
+        "🇮🇷 IR 03 - port"
       ],
       "url": "https://www.google.com/generate_204"
     },
