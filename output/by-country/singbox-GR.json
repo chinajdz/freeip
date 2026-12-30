@@ -6,14 +6,22 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇬🇷 GR 01 - port"
+        "🇬🇷 GR 01 - port",
+        "🇬🇷 GR 02 - port",
+        "🇬🇷 GR 03 - port",
+        "🇬🇷 GR 04 - port",
+        "🇬🇷 GR 05 - port"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇬🇷 GR 01 - port"
+        "🇬🇷 GR 01 - port",
+        "🇬🇷 GR 02 - port",
+        "🇬🇷 GR 03 - port",
+        "🇬🇷 GR 04 - port",
+        "🇬🇷 GR 05 - port"
       ],
       "url": "https://www.google.com/generate_204"
     },
