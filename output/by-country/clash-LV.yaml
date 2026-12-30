@@ -14,8 +14,30 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: 87.82.206.6
 - name: 🇱🇻 LV 02 - port
+  type: vmess
+  server: 87.82.206.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇱🇻 LV 03 - port
+  type: vmess
+  server: 87.82.206.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇱🇻 LV 04 - port
   type: vmess
   server: 87.82.206.8
   port: 1270
@@ -26,35 +48,10 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇱🇻 LV 03 - port
+- name: 🇱🇻 LV 05 - port
   type: vmess
   server: 87.82.206.15
   port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇱🇻 LV 04 - port
-  type: vless
-  server: 31.56.197.165
-  port: 443
-  uuid: b538377e-c372-414d-bd02-becfed21852f
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: shazam.wbciran.com
-  network: ws
-  ws-opts:
-    path: /usiHjIz
-    headers:
-      Host: shazam.wbciran.com
-- name: 🇱🇻 LV 05 - port
-  type: vmess
-  server: 87.82.206.17
-  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -66,17 +63,6 @@ proxies:
   type: vmess
   server: 87.82.206.6
   port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 87.82.206.6
-- name: 🇱🇻 LV 07 - port
-  type: vmess
-  server: 87.82.206.17
-  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -95,7 +81,6 @@ proxy-groups:
   - 🇱🇻 LV 04 - port
   - 🇱🇻 LV 05 - port
   - 🇱🇻 LV 06 - port
-  - 🇱🇻 LV 07 - port
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -107,6 +92,5 @@ proxy-groups:
   - 🇱🇻 LV 04 - port
   - 🇱🇻 LV 05 - port
   - 🇱🇻 LV 06 - port
-  - 🇱🇻 LV 07 - port
 rules:
 - MATCH,PROXIES
