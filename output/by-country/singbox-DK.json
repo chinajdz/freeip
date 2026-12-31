@@ -8,7 +8,8 @@
         "auto",
         "🇩🇰 DK 01 - port",
         "🇩🇰 DK 02 - port",
-        "🇩🇰 DK 03 - port"
+        "🇩🇰 DK 03 - port",
+        "🇩🇰 DK 04 - port"
       ]
     },
     {
@@ -17,7 +18,8 @@
       "outbounds": [
         "🇩🇰 DK 01 - port",
         "🇩🇰 DK 02 - port",
-        "🇩🇰 DK 03 - port"
+        "🇩🇰 DK 03 - port",
+        "🇩🇰 DK 04 - port"
       ],
       "url": "https://www.google.com/generate_204"
     },
