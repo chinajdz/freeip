@@ -6,6 +6,17 @@ log-level: info
 proxies:
 - name: 🇱🇻 LV 01 - port
   type: vmess
+  server: 87.82.206.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 87.82.206.8
+- name: 🇱🇻 LV 02 - port
+  type: vmess
   server: 87.82.206.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -14,18 +25,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
-- name: 🇱🇻 LV 02 - port
-  type: vmess
-  server: 87.82.206.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
+  servername: xmfhlpy.com
 - name: 🇱🇻 LV 03 - port
   type: vmess
   server: 87.82.206.8
@@ -39,17 +39,6 @@ proxies:
   servername: ''
 - name: 🇱🇻 LV 04 - port
   type: vmess
-  server: 87.82.206.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇱🇻 LV 05 - port
-  type: vmess
   server: 87.82.206.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -58,8 +47,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇱🇻 LV 06 - port
+  servername: None
+- name: 🇱🇻 LV 05 - port
   type: vmess
   server: 87.82.206.6
   port: 11371
@@ -69,7 +58,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 87.82.206.6
+  servername: None
 proxy-groups:
 - name: PROXIES
   type: select
@@ -80,7 +69,6 @@ proxy-groups:
   - 🇱🇻 LV 03 - port
   - 🇱🇻 LV 04 - port
   - 🇱🇻 LV 05 - port
-  - 🇱🇻 LV 06 - port
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -91,6 +79,5 @@ proxy-groups:
   - 🇱🇻 LV 03 - port
   - 🇱🇻 LV 04 - port
   - 🇱🇻 LV 05 - port
-  - 🇱🇻 LV 06 - port
 rules:
 - MATCH,PROXIES

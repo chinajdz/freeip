@@ -25,7 +25,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: None
 - name: 🇰🇭 KH 03 - port
   type: vmess
   server: 164.37.216.8
@@ -38,19 +38,15 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇰🇭 KH 04 - port
-  type: vmess
-  server: 164.37.216.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 164.37.216.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 - name: 🇰🇭 KH 05 - port
   type: vmess
-  server: 164.37.216.17
+  server: 164.37.216.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -61,7 +57,7 @@ proxies:
   servername: ''
 - name: 🇰🇭 KH 06 - port
   type: vmess
-  server: 164.37.216.8
+  server: 164.37.216.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -72,7 +68,7 @@ proxies:
   servername: ''
 - name: 🇰🇭 KH 07 - port
   type: vmess
-  server: 164.37.216.8
+  server: 164.37.216.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -82,13 +78,6 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇰🇭 KH 08 - port
-  type: ss
-  server: 164.37.216.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇰🇭 KH 09 - port
   type: vmess
   server: 164.37.216.17
   port: 1270
@@ -98,7 +87,40 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: ''
+- name: 🇰🇭 KH 09 - port
+  type: vmess
+  server: 164.37.216.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇰🇭 KH 10 - port
+  type: vmess
+  server: 164.37.216.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇰🇭 KH 11 - port
+  type: vmess
+  server: 164.37.216.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 164.37.216.17
 proxy-groups:
 - name: PROXIES
   type: select
@@ -113,6 +135,8 @@ proxy-groups:
   - 🇰🇭 KH 07 - port
   - 🇰🇭 KH 08 - port
   - 🇰🇭 KH 09 - port
+  - 🇰🇭 KH 10 - port
+  - 🇰🇭 KH 11 - port
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -127,5 +151,7 @@ proxy-groups:
   - 🇰🇭 KH 07 - port
   - 🇰🇭 KH 08 - port
   - 🇰🇭 KH 09 - port
+  - 🇰🇭 KH 10 - port
+  - 🇰🇭 KH 11 - port
 rules:
 - MATCH,PROXIES
