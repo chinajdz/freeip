@@ -5,6 +5,13 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇲🇾 MY 01 - port
+  type: ss
+  server: 151.244.14.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇲🇾 MY 02 - port
   type: vmess
   server: 151.244.14.8
   port: 1270
@@ -15,9 +22,9 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇲🇾 MY 02 - port
+- name: 🇲🇾 MY 03 - port
   type: vmess
-  server: 151.244.14.17
+  server: 152.233.3.33
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -26,9 +33,16 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇲🇾 MY 03 - port
+- name: 🇲🇾 MY 04 - port
+  type: ss
+  server: 152.233.3.33
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇲🇾 MY 05 - port
   type: vmess
-  server: 151.244.14.17
+  server: 151.244.14.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -36,21 +50,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
-- name: 🇲🇾 MY 04 - port
-  type: ss
-  server: 151.244.14.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇲🇾 MY 05 - port
-  type: ss
-  server: 151.244.14.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
+  servername: 151.244.14.8
 - name: 🇲🇾 MY 06 - port
   type: vmess
   server: 151.244.14.17
@@ -63,19 +63,15 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇲🇾 MY 07 - port
-  type: vmess
-  server: 151.244.14.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 151.244.14.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.244.14.8
 - name: 🇲🇾 MY 08 - port
   type: vmess
-  server: 152.233.3.33
+  server: 151.244.14.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -86,6 +82,17 @@ proxies:
   servername: ''
 - name: 🇲🇾 MY 09 - port
   type: vmess
+  server: 151.244.14.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇲🇾 MY 10 - port
+  type: vmess
   server: 152.233.3.33
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -95,13 +102,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇲🇾 MY 10 - port
-  type: ss
-  server: 152.233.3.33
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 proxy-groups:
 - name: PROXIES
   type: select

@@ -17,8 +17,8 @@ proxies:
   servername: None
 - name: 🇧🇷 BR 02 - port
   type: vmess
-  server: 151.244.213.8
-  port: 1270
+  server: 151.244.213.24
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -28,7 +28,7 @@ proxies:
   servername: None
 - name: 🇧🇷 BR 03 - port
   type: vmess
-  server: 151.245.115.8
+  server: 151.244.213.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -39,8 +39,8 @@ proxies:
   servername: None
 - name: 🇧🇷 BR 04 - port
   type: vmess
-  server: 151.244.213.51
-  port: 11371
+  server: 151.245.115.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -49,28 +49,6 @@ proxies:
   skip-cert-verify: true
   servername: None
 - name: 🇧🇷 BR 05 - port
-  type: vmess
-  server: 151.244.213.24
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇧🇷 BR 06 - port
-  type: vmess
-  server: 151.244.213.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.244.213.17
-- name: 🇧🇷 BR 07 - port
   type: vmess
   server: 151.244.213.53
   port: 1270
@@ -81,7 +59,18 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇧🇷 BR 08 - port
+- name: 🇧🇷 BR 06 - port
+  type: vmess
+  server: 151.244.213.51
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇧🇷 BR 07 - port
   type: vmess
   server: 103.14.27.207
   port: 1270
@@ -92,7 +81,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇧🇷 BR 09 - port
+- name: 🇧🇷 BR 08 - port
   type: vmess
   server: 103.88.232.55
   port: 1270
@@ -103,7 +92,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇧🇷 BR 10 - port
+- name: 🇧🇷 BR 09 - port
   type: ss
   server: 103.14.27.239
   port: 19999
@@ -124,7 +113,6 @@ proxy-groups:
   - 🇧🇷 BR 07 - port
   - 🇧🇷 BR 08 - port
   - 🇧🇷 BR 09 - port
-  - 🇧🇷 BR 10 - port
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -139,6 +127,5 @@ proxy-groups:
   - 🇧🇷 BR 07 - port
   - 🇧🇷 BR 08 - port
   - 🇧🇷 BR 09 - port
-  - 🇧🇷 BR 10 - port
 rules:
 - MATCH,PROXIES
