@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: 🇮🇱 IL 01 - port
   type: vmess
-  server: 79.176.255.15
+  server: 79.176.255.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -14,7 +14,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 79.176.255.15
+  servername: None
 - name: 🇮🇱 IL 02 - port
   type: ss
   server: 79.176.255.18
@@ -31,7 +31,7 @@ proxies:
   udp: true
 - name: 🇮🇱 IL 04 - port
   type: vmess
-  server: 79.176.255.6
+  server: 79.176.255.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -39,7 +39,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: 79.176.255.15
 proxy-groups:
 - name: PROXIES
   type: select

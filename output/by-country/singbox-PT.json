@@ -8,7 +8,10 @@
         "auto",
         "🇵🇹 PT 01 - port",
         "🇵🇹 PT 02 - port",
-        "🇵🇹 PT 03 - port"
+        "🇵🇹 PT 03 - port",
+        "🇵🇹 PT 04 - port",
+        "🇵🇹 PT 05 - port",
+        "🇵🇹 PT 06 - port"
       ]
     },
     {
@@ -17,7 +20,10 @@
       "outbounds": [
         "🇵🇹 PT 01 - port",
         "🇵🇹 PT 02 - port",
-        "🇵🇹 PT 03 - port"
+        "🇵🇹 PT 03 - port",
+        "🇵🇹 PT 04 - port",
+        "🇵🇹 PT 05 - port",
+        "🇵🇹 PT 06 - port"
       ],
       "url": "https://www.google.com/generate_204"
     },
